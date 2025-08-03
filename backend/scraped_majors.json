@@ -1,0 +1,402 @@
+{
+  "timestamp": "2025-08-02T07:57:32.879Z",
+  "totalScraped": 20,
+  "failedCount": 0,
+  "duration": 219761,
+  "majors": [
+    {
+      "id": "65569",
+      "title": "麻省理工学院金融硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/65569",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          Optional          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          Optional          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/65569"
+      }
+    },
+    {
+      "id": "72540",
+      "title": "麻省理工学院计算科学与工程硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/72540",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/72540"
+      }
+    },
+    {
+      "id": "65504",
+      "title": "麻省理工学院商业分析硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/65504",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/65504"
+      }
+    },
+    {
+      "id": "71808",
+      "title": "麻省理工学院机械工程理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/71808",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71808"
+      }
+    },
+    {
+      "id": "73510",
+      "title": "麻省理工学院制造工程硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/73510",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/73510"
+      }
+    },
+    {
+      "id": "71870",
+      "title": "麻省理工学院材料科学与工程理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/71870",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71870"
+      }
+    },
+    {
+      "id": "71771",
+      "title": "麻省理工学院化学工程实践理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/71771",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71771"
+      }
+    },
+    {
+      "id": "71967",
+      "title": "麻省理工学院土木与环境工程工学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/71967",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71967"
+      }
+    },
+    {
+      "id": "71968",
+      "title": "麻省理工学院土木与环境工程理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/71968",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71968"
+      }
+    },
+    {
+      "id": "72539",
+      "title": "麻省理工学院房地产开发硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/72539",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/72539"
+      }
+    },
+    {
+      "id": "75196",
+      "title": "麻省理工学院工商管理硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/75196",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          90          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/75196"
+      }
+    },
+    {
+      "id": "72113",
+      "title": "麻省理工学院运筹学理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/72113",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/72113"
+      }
+    },
+    {
+      "id": "73511",
+      "title": "麻省理工学院科技政策硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/73511",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {},
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/73511"
+      }
+    },
+    {
+      "id": "62381",
+      "title": "帝国理工学院金融科技理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/62381",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "averageGPA": 211
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/62381"
+      }
+    },
+    {
+      "id": "50104",
+      "title": "帝国理工学院数学与金融理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/50104",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "averageGPA": 211
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50104"
+      }
+    },
+    {
+      "id": "50124",
+      "title": "帝国理工学院风险管理与金融工程理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/50124",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "averageGPA": 211
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50124"
+      }
+    },
+    {
+      "id": "50116",
+      "title": "帝国理工学院气候变化、管理与金融理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/50116",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "averageGPA": 211
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50116"
+      }
+    },
+    {
+      "id": "50118",
+      "title": "帝国理工学院金融学理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/50118",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "averageGPA": 211
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50118"
+      }
+    },
+    {
+      "id": "50119",
+      "title": "帝国理工学院金融与会计理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/50119",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "averageGPA": 211
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50119"
+      }
+    },
+    {
+      "id": "50122",
+      "title": "帝国理工学院投资与财富管理理学硕士",
+      "university": "",
+      "detailUrl": "https://m.compassedu.hk/majr/50122",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "averageGPA": 211
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50122"
+      }
+    }
+  ]
+}

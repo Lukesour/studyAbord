@@ -1,0 +1,1530 @@
+[
+  {
+    "id": "65569",
+    "title": "麻省理工学院金融硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/65569",
+    "projectInfo": {
+      "direction": "金融",
+      "category": "确认",
+      "admissionTime": "秋季",
+      "duration": "12或18个月",
+      "tuition": "80718美元/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "需要学习过线性代数、微积分、概率论、随机过程、统计学/计量经济学的课程与掌握计算机编程技能",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "MFin项目有四个Concentration",
+        "对应不同的选修课程",
+        "可根据个人兴趣选择其中之一。"
+      ],
+      "description": "时长可以选 12months或 18months，后者包括实习，有capital markets，corporate finance，fe，impact finance 4个track。在网申阶段就要"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:45:40.323Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/65569",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "72540",
+    "title": "麻省理工学院计算科学与工程硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/72540",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "确认",
+      "admissionTime": "秋季",
+      "duration": "两年",
+      "tuition": "28,795美元/学期"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "需要一些计算科学与工程 (CSE) 背景，并获得 CSE 学位。入学没有特定的先决条件课程。 但是，我们确实希望未来的学生在核心学科领域拥有坚实的基础，例如工程、材料科学、物理学或数学。 该项目技术性",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:45:49.132Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/72540",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "65504",
+    "title": "麻省理工学院商业分析硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/65504",
+    "projectInfo": {
+      "direction": "商业分析",
+      "category": "确认",
+      "admissionTime": "秋季",
+      "duration": "12个月",
+      "tuition": "82368美元"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "商业分析"
+      ],
+      "description": "课程是技术导向型，数学和计算机科学的权重会很大，要求也很高。秋季学期旨在提升学生的数学方法和大数据分析算法的专业技能，春季学期则注重培养学生具体的商业数据应用能力，让数据在商业环境落地，夏季学期则让学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:45:57.185Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/65504",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "71808",
+    "title": "麻省理工学院机械工程理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71808",
+    "projectInfo": {
+      "direction": "机械工程",
+      "category": "",
+      "admissionTime": "秋季",
+      "duration": "72units",
+      "tuition": "55510美元/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "机械工程"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:05.053Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71808",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "73510",
+    "title": "麻省理工学院制造工程硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/73510",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.061Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/73510",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "71870",
+    "title": "麻省理工学院材料科学与工程理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71870",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71870",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "71771",
+    "title": "麻省理工学院化学工程实践理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71771",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71771",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "71967",
+    "title": "麻省理工学院土木与环境工程工学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71967",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71967",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "71968",
+    "title": "麻省理工学院土木与环境工程理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71968",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71968",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "72539",
+    "title": "麻省理工学院房地产开发硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/72539",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/72539",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "75196",
+    "title": "麻省理工学院工商管理硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75196",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75196",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "72113",
+    "title": "麻省理工学院运筹学理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/72113",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/72113",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "73511",
+    "title": "麻省理工学院科技政策硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/73511",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/73511",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "62381",
+    "title": "帝国理工学院金融科技理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62381",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62381",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50104",
+    "title": "帝国理工学院数学与金融理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50104",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50104",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50124",
+    "title": "帝国理工学院风险管理与金融工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50124",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.063Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50124",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50116",
+    "title": "帝国理工学院气候变化、管理与金融理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50116",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50116",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50118",
+    "title": "帝国理工学院金融学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50118",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50118",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50119",
+    "title": "帝国理工学院金融与会计理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50119",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50119",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50122",
+    "title": "帝国理工学院投资与财富管理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50122",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50122",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50087",
+    "title": "帝国理工学院金属与能源金融理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50087",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50087",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50079",
+    "title": "帝国理工学院高级计算理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50079",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50079",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "62383",
+    "title": "帝国理工学院人工智能理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62383",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62383",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "75216",
+    "title": "帝国理工学院人工智能应用与创新理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75216",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75216",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50086",
+    "title": "帝国理工学院计算理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50086",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50086",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50080",
+    "title": "帝国理工学院计算（人工智能与机器学习）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50080",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50080",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50081",
+    "title": "帝国理工学院计算（管理与金融）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50081",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50081",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50083",
+    "title": "帝国理工学院计算（安全与可靠性）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50083",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50083",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50084",
+    "title": "帝国理工学院计算（软件工程）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50084",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50084",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50085",
+    "title": "帝国理工学院计算机（视觉运算与机器人学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50085",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50085",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50115",
+    "title": "帝国理工学院商业分析理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50115",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50115",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50117",
+    "title": "帝国理工学院商业经济与战略理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50117",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50117",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50090",
+    "title": "帝国理工学院模拟与数字集成电路设计理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50090",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50090",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "62989",
+    "title": "帝国理工学院应用机器学习理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62989",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62989",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50091",
+    "title": "帝国理工学院通信与信号处理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50091",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50091",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50092",
+    "title": "帝国理工学院控制与优化理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50092",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50092",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50093",
+    "title": "帝国理工学院未来电网理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50093",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50093",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "75221",
+    "title": "帝国理工学院传感器系统工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75221",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75221",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50055",
+    "title": "帝国理工学院航空学、流量管理与流体结构相互作用高级计算方法理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50055",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50055",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50107",
+    "title": "帝国理工学院高级机械工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50107",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50107",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "62384",
+    "title": "帝国理工学院可持续基础设施高级材料理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62384",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62384",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50101",
+    "title": "帝国理工学院高级材料科学与工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50101",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50101",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50056",
+    "title": "帝国理工学院复合材料：高级复合材料科学、技术与工程应用理学硕士",
+    "university": "帝国理工学院复合材料",
+    "detailUrl": "https://m.compassedu.hk/majr/50056",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50056",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50125",
+    "title": "帝国理工学院战略营销理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50125",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50125",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50058",
+    "title": "帝国理工学院高级化学工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50058",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50058",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50059",
+    "title": "帝国理工学院高级化学工程与生物技术理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50059",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50059",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50060",
+    "title": "帝国理工学院机器学习与过程系统工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50060",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50060",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50057",
+    "title": "帝国理工学院生物医学工程（生物材料）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50057",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50057",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74633",
+    "title": "帝国理工学院生物医学工程（生物力学与力学生物学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74633",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74633",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74634",
+    "title": "帝国理工学院生物医学工程（计算生物工程）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74634",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74634",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74635",
+    "title": "帝国理工学院生物医学工程（医学物理）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74635",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74635",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74636",
+    "title": "帝国理工学院生物医学工程（神经技术）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74636",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74636",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66646",
+    "title": "帝国理工学院生物医学工程学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66646",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66646",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "61324",
+    "title": "帝国理工学院人类与生物机器人理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/61324",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/61324",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50062",
+    "title": "帝国理工学院混凝土结构理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50062",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50062",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50064",
+    "title": "帝国理工学院地震工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50064",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50064",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "61325",
+    "title": "帝国理工学院近海、沿海与建筑环境工程流体力学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/61325",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.064Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/61325",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50067",
+    "title": "帝国理工学院通用结构工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50067",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50067",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "75483",
+    "title": "帝国理工学院通用结构工程与数据科学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75483",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75483",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74781",
+    "title": "帝国理工学院岩土与地震工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74781",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74781",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74782",
+    "title": "帝国理工学院岩土与地质环境工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74782",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74782",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74783",
+    "title": "帝国理工学院岩土与地质工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74783",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74783",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74784",
+    "title": "帝国理工学院岩土工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74784",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74784",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74785",
+    "title": "帝国理工学院岩土工程与数据科学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74785",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74785",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "75218",
+    "title": "帝国理工学院岩土工程与海洋可再生能源理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75218",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75218",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50075",
+    "title": "帝国理工学院钢结构设计理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50075",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50075",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50123",
+    "title": "帝国理工学院管理学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50123",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50123",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74787",
+    "title": "帝国理工学院清洁技术创新理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74787",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74787",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "67742",
+    "title": "帝国理工学院保护科学与实践理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/67742",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/67742",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50065",
+    "title": "帝国理工学院环境工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50065",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50065",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74786",
+    "title": "帝国理工学院环境工程与数据科学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74786",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74786",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50053",
+    "title": "帝国理工学院环境技术理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50053",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50053",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50069",
+    "title": "帝国理工学院水文学与水资源管理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50069",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50069",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50120",
+    "title": "帝国理工学院创新、创业与管理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50120",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50120",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "62662",
+    "title": "帝国理工学院工商管理硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62662",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62662",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "75217",
+    "title": "帝国理工学院可再生能源与人工智能和数据科学理学硕士（地质学与地球物理学）",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75217",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75217",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50108",
+    "title": "帝国理工学院可持续能源未来理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50108",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50108",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50054",
+    "title": "帝国理工学院高级航空工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50054",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50054",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "67744",
+    "title": "帝国理工学院地球能源（机器学习与数据科学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/67744",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/67744",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50077",
+    "title": "帝国理工学院运输理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50077",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50077",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74529",
+    "title": "帝国理工学院数据科学的运输理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74529",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74529",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "62061",
+    "title": "帝国理工学院公共健康硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62061",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62061",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "62059",
+    "title": "帝国理工学院流行病学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62059",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62059",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50121",
+    "title": "帝国理工学院全球健康管理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50121",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50121",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66645",
+    "title": "帝国理工学院心血管与呼吸保健理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66645",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66645",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66648",
+    "title": "帝国理工学院基因、药物与干细胞 - 新疗法理学硕士",
+    "university": "帝国理工学院基因、药物与干细胞",
+    "detailUrl": "https://m.compassedu.hk/majr/66648",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66648",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66649",
+    "title": "帝国理工学院基因组医学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66649",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66649",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66652",
+    "title": "帝国理工学院医学超声（超声心电图）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66652",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66652",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74505",
+    "title": "帝国理工学院医学超声（血管）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74505",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74505",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50126",
+    "title": "帝国理工学院科学传播理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50126",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50126",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50127",
+    "title": "帝国理工学院科学媒体制作理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50127",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50127",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50114",
+    "title": "帝国理工学院创新设计工程文学/理学硕士（帝国理工学院-皇家艺术学院联合开设）",
+    "university": "帝国理工学院创新设计工程文学/理学硕士（帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50114",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50114",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50094",
+    "title": "帝国理工学院应用生物科学与生物技术理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50094",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50094",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "61326",
+    "title": "帝国理工学院应用计算科学与工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/61326",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/61326",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66644",
+    "title": "帝国理工学院应用基因组学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66644",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66644",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50103",
+    "title": "帝国理工学院应用数学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50103",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.065Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50103",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "74788",
+    "title": "帝国理工学院生物科学未来：沟通、创新与创业理学硕士",
+    "university": "帝国理工学院生物科学未来",
+    "detailUrl": "https://m.compassedu.hk/majr/74788",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74788",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "75219",
+    "title": "帝国理工学院设计工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75219",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75219",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "75220",
+    "title": "帝国理工学院设计与行为科学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75220",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75220",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "67743",
+    "title": "帝国理工学院数字化学和人工智能与自动化理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/67743",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/67743",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66647",
+    "title": "帝国理工学院环境数据科学与机器学习理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66647",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66647",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "62060",
+    "title": "帝国理工学院健康数据分析与机器学习理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62060",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62060",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66650",
+    "title": "帝国理工学院人类分子遗传学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66650",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66650",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66651",
+    "title": "帝国理工学院免疫学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66651",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66651",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50096",
+    "title": "帝国理工学院生命星球（生态学与进化论计算方法）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50096",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50096",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50098",
+    "title": "帝国理工学院生命星球（生态应用）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50098",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50098",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50099",
+    "title": "帝国理工学院生命星球（生态学、进化与保护）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50099",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50099",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66653",
+    "title": "帝国理工学院病毒分子生物学与病理学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66653",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66653",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66654",
+    "title": "帝国理工学院分子医学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66654",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66654",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50109",
+    "title": "帝国理工学院光学与光子学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50109",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50109",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50110",
+    "title": "帝国理工学院物理学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50110",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50110",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66655",
+    "title": "帝国理工学院物理学与扩展研究理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66655",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66655",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66656",
+    "title": "帝国理工学院物理学与量子动力学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66656",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66656",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50105",
+    "title": "帝国理工学院纯数学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50105",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50105",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50111",
+    "title": "帝国理工学院量子场与基本力理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50111",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50111",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66657",
+    "title": "帝国理工学院生殖与发育生物学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66657",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66657",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "62663",
+    "title": "帝国理工学院安全与弹性：科学与技术理学硕士",
+    "university": "帝国理工学院安全与弹性",
+    "detailUrl": "https://m.compassedu.hk/majr/62663",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62663",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "50106",
+    "title": "帝国理工学院统计学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50106",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50106",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66658",
+    "title": "帝国理工学院统计学（应用统计学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66658",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66658",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  },
+  {
+    "id": "66659",
+    "title": "帝国理工学院统计学（生物统计学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66659",
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:46:07.066Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66659",
+      "extractionMethod": "enhanced_scraper_v2",
+      "error": "Error: Attempted to use detached Frame 'F4F9BB8237967D97E014237726866415'."
+    }
+  }
+]

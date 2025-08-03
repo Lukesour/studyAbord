@@ -1,0 +1,398 @@
+[
+  {
+    "id": "compassedu_0001",
+    "name": "金融硕士",
+    "nameEn": "Master of Finance",
+    "universityId": "mit",
+    "universityName": "麻省理工学院",
+    "degree": "Master",
+    "category": "商科",
+    "subcategory": "金融",
+    "location": "麻省理工学院",
+    "region": "美国",
+    "country": "美国",
+    "qsRanking": null,
+    "ranking": 999,
+    "duration": "12或18个月",
+    "tuition": "$80718",
+    "startDate": "秋季",
+    "applicationDeadline": "2025-01-03 (Round 1)",
+    "requirements": [
+      "建议GPA 3.82+"
+    ],
+    "language": "英语",
+    "prerequisites": [
+      "线性代数、微积分、概率论、随机过程、统计学/计量经济学的课程与掌握计算机编程技能\n\n\n\n语言要求\n\n\n\n类型\n是否接受\n总分\n小分要求\n\n\n托福\n\n                          是\n                      \n\n                          Optional          \n\n                          /\n                      \n\n\n雅思\n\n                          是\n                      \n\n                          Optional          \n\n                          /\n                      \n\n\nGMAT\n\n                          是\n                      \n\n                          /\n                      \n\n                          /\n                      \n\n\nGRE\n\n                          是\n                      \n\n                          /\n                      \n\n                          /\n                      \n\n\n\n\n\n申请时间\n\n\n\n开放时间\n截止时间\n\n\n-\n\n2025-01-03\nRound 1              \n\n\n\n\n\n\n\n\n\n细分方向\n\nMFin项目有四个Concentration，对应不同的选修课程，可根据个人兴趣选择其中之一"
+    ],
+    "employmentRate": 99,
+    "averageSalary": "$95000",
+    "description": "金融硕士是麻省理工学院的优质专业项目，专业方向为金融，属于STEM类别，项目特色：MFin项目有四个Concentration，对应不同的选修课程，可根据个人兴趣选择其中之一。。",
+    "projectInfo": {
+      "duration": "12或18个月",
+      "tuitionFee": "$80718",
+      "startDate": "秋季",
+      "applicationDeadline": "2025-01-03 (Round 1)",
+      "projectCategory": "STEM",
+      "projectSize": "132人",
+      "programTracks": "MFin项目有四个Concentration，对应不同的选修课程，可根据个人兴趣选择其中之一。"
+    },
+    "applicationRequirements": {
+      "gpaRequirement": "建议GPA 3.82+",
+      "academicBackground": "线性代数、微积分、概率论、随机过程、统计学/计量经济学的课程与掌握计算机编程技能\n\n\n\n语言要求\n\n\n\n类型\n是否接受\n总分\n小分要求\n\n\n托福\n\n                          是\n                      \n\n                          Optional          \n\n                          /\n                      \n\n\n雅思\n\n                          是\n                      \n\n                          Optional          \n\n                          /\n                      \n\n\nGMAT\n\n                          是\n                      \n\n                          /\n                      \n\n                          /\n                      \n\n\nGRE\n\n                          是\n                      \n\n                          /\n                      \n\n                          /\n                      \n\n\n\n\n\n申请时间\n\n\n\n开放时间\n截止时间\n\n\n-\n\n2025-01-03\nRound 1              \n\n\n\n\n\n\n\n\n\n细分方向\n\nMFin项目有四个Concentration，对应不同的选修课程，可根据个人兴趣选择其中之一",
+      "languageRequirements": {
+        "托福": {
+          "accepted": "是",
+          "totalScore": "Optional",
+          "subScores": "/"
+        },
+        "雅思": {
+          "accepted": "是",
+          "totalScore": "Optional",
+          "subScores": "/"
+        },
+        "GMAT": {
+          "accepted": "是",
+          "totalScore": "/",
+          "subScores": "/"
+        },
+        "GRE": {
+          "accepted": "是",
+          "totalScore": "/",
+          "subScores": "/"
+        }
+      },
+      "applicationDeadlines": [
+        {
+          "date": "2025-01-03",
+          "round": "Round 1"
+        }
+      ]
+    },
+    "statistics": {
+      "averageGPA": "3.82",
+      "internationalRatio": "92%",
+      "genderRatio": "56:44",
+      "employmentRate": "99%",
+      "averageSalary": "95000美元",
+      "projectSize": "132人"
+    },
+    "detailUrl": "https://m.compassedu.hk/majr/65569",
+    "lastUpdated": "2025-08-02T08:40:08.358300",
+    "dataSource": "compassedu.hk",
+    "crawlTime": "2025-08-01 23:09:39"
+  },
+  {
+    "id": "compassedu_0002",
+    "name": "计算科学与工程硕士",
+    "nameEn": "MS in Computational Science and Engineering（暂停招生）",
+    "universityId": "mit",
+    "universityName": "麻省理工学院",
+    "degree": "Master",
+    "category": "工科",
+    "subcategory": "计算机",
+    "location": "麻省理工学院",
+    "region": "美国",
+    "country": "美国",
+    "qsRanking": null,
+    "ranking": 999,
+    "duration": "两年",
+    "tuition": "$28,795",
+    "startDate": "秋季",
+    "applicationDeadline": "2023-12-15 (Round 1)",
+    "requirements": [],
+    "language": "英语",
+    "prerequisites": [],
+    "employmentRate": 0,
+    "averageSalary": "待查询",
+    "description": "计算科学与工程硕士是麻省理工学院的优质专业项目，专业方向为计算机，属于STEM类别。",
+    "projectInfo": {
+      "duration": "两年",
+      "tuitionFee": "$28,795",
+      "startDate": "秋季",
+      "applicationDeadline": "2023-12-15 (Round 1)",
+      "projectCategory": "STEM",
+      "projectSize": "",
+      "programTracks": ""
+    },
+    "applicationRequirements": {
+      "gpaRequirement": "",
+      "academicBackground": "",
+      "languageRequirements": {
+        "托福": {
+          "accepted": "否",
+          "totalScore": "/",
+          "subScores": "/"
+        },
+        "雅思": {
+          "accepted": "是",
+          "totalScore": "7",
+          "subScores": "/"
+        },
+        "GMAT": {
+          "accepted": "否",
+          "totalScore": "/",
+          "subScores": "/"
+        },
+        "GRE": {
+          "accepted": "是",
+          "totalScore": "/",
+          "subScores": "/"
+        }
+      },
+      "applicationDeadlines": [
+        {
+          "date": "2023-12-15",
+          "round": "Round 1"
+        }
+      ]
+    },
+    "statistics": {
+      "averageGPA": "",
+      "internationalRatio": "",
+      "genderRatio": "",
+      "employmentRate": "",
+      "averageSalary": "",
+      "projectSize": ""
+    },
+    "detailUrl": "https://m.compassedu.hk/majr/72540",
+    "lastUpdated": "2025-08-02T08:40:08.358376",
+    "dataSource": "compassedu.hk",
+    "crawlTime": "2025-08-01 23:09:56"
+  },
+  {
+    "id": "compassedu_0003",
+    "name": "商业分析硕士",
+    "nameEn": "Master of Business Analytics",
+    "universityId": "mit",
+    "universityName": "麻省理工学院",
+    "degree": "Master",
+    "category": "商科",
+    "subcategory": "商业分析",
+    "location": "麻省理工学院",
+    "region": "美国",
+    "country": "美国",
+    "qsRanking": null,
+    "ranking": 999,
+    "duration": "12个月",
+    "tuition": "$82368",
+    "startDate": "秋季",
+    "applicationDeadline": "2025-01-03 (Round 1)",
+    "requirements": [
+      "建议GPA 3.9+"
+    ],
+    "language": "英语",
+    "prerequisites": [],
+    "employmentRate": 100,
+    "averageSalary": "$110000",
+    "description": "商业分析硕士是麻省理工学院的优质专业项目，专业方向为商业分析，属于STEM类别。",
+    "projectInfo": {
+      "duration": "12个月",
+      "tuitionFee": "$82368",
+      "startDate": "秋季",
+      "applicationDeadline": "2025-01-03 (Round 1)",
+      "projectCategory": "STEM",
+      "projectSize": "60人",
+      "programTracks": ""
+    },
+    "applicationRequirements": {
+      "gpaRequirement": "建议GPA 3.9+",
+      "academicBackground": "",
+      "languageRequirements": {
+        "托福": {
+          "accepted": "是",
+          "totalScore": "/",
+          "subScores": "/"
+        },
+        "雅思": {
+          "accepted": "是",
+          "totalScore": "/",
+          "subScores": "/"
+        },
+        "GMAT": {
+          "accepted": "是",
+          "totalScore": "/",
+          "subScores": "/"
+        },
+        "GRE": {
+          "accepted": "是",
+          "totalScore": "/",
+          "subScores": "/"
+        }
+      },
+      "applicationDeadlines": [
+        {
+          "date": "2025-01-03",
+          "round": "Round 1"
+        }
+      ]
+    },
+    "statistics": {
+      "averageGPA": "3.9",
+      "internationalRatio": "70%",
+      "genderRatio": "63:37",
+      "employmentRate": "100%",
+      "averageSalary": "110000美元",
+      "projectSize": "60人"
+    },
+    "detailUrl": "https://m.compassedu.hk/majr/65504",
+    "lastUpdated": "2025-08-02T08:40:08.358393",
+    "dataSource": "compassedu.hk",
+    "crawlTime": "2025-08-01 23:10:13"
+  },
+  {
+    "id": "compassedu_0004",
+    "name": "机械工程理学硕士",
+    "nameEn": "Master of Science in Mechanical Engineering (SMME)",
+    "universityId": "mit",
+    "universityName": "麻省理工学院",
+    "degree": "Master",
+    "category": "工科",
+    "subcategory": "机械工程",
+    "location": "麻省理工学院",
+    "region": "美国",
+    "country": "美国",
+    "qsRanking": null,
+    "ranking": 999,
+    "duration": "72units",
+    "tuition": "$55510",
+    "startDate": "秋季",
+    "applicationDeadline": "2022-12-15 (Round 1)",
+    "requirements": [],
+    "language": "英语",
+    "prerequisites": [],
+    "employmentRate": 0,
+    "averageSalary": "待查询",
+    "description": "机械工程理学硕士是麻省理工学院的优质专业项目，专业方向为机械工程。",
+    "projectInfo": {
+      "duration": "72units",
+      "tuitionFee": "$55510",
+      "startDate": "秋季",
+      "applicationDeadline": "2022-12-15 (Round 1)",
+      "projectCategory": "",
+      "projectSize": "",
+      "programTracks": ""
+    },
+    "applicationRequirements": {
+      "gpaRequirement": "",
+      "academicBackground": "",
+      "languageRequirements": {
+        "托福": {
+          "accepted": "是",
+          "totalScore": "100",
+          "subScores": "/"
+        },
+        "雅思": {
+          "accepted": "是",
+          "totalScore": "7",
+          "subScores": "/"
+        },
+        "GMAT": {
+          "accepted": "否",
+          "totalScore": "/",
+          "subScores": "/"
+        },
+        "GRE": {
+          "accepted": "是",
+          "totalScore": "/",
+          "subScores": "/"
+        }
+      },
+      "applicationDeadlines": [
+        {
+          "date": "2022-12-15",
+          "round": "Round 1"
+        }
+      ]
+    },
+    "statistics": {
+      "averageGPA": "",
+      "internationalRatio": "",
+      "genderRatio": "",
+      "employmentRate": "",
+      "averageSalary": "",
+      "projectSize": ""
+    },
+    "detailUrl": "https://m.compassedu.hk/majr/71808",
+    "lastUpdated": "2025-08-02T08:40:08.358402",
+    "dataSource": "compassedu.hk",
+    "crawlTime": "2025-08-01 23:10:30"
+  },
+  {
+    "id": "compassedu_0005",
+    "name": "制造工程硕士",
+    "nameEn": "MEng in Manufacturing",
+    "universityId": "mit",
+    "universityName": "麻省理工学院",
+    "degree": "Master",
+    "category": "工科",
+    "subcategory": "机械工程",
+    "location": "麻省理工学院",
+    "region": "美国",
+    "country": "美国",
+    "qsRanking": null,
+    "ranking": 999,
+    "duration": "12个月",
+    "tuition": "$44,720",
+    "startDate": "秋季",
+    "applicationDeadline": "2022-12-15 (Round 1)",
+    "requirements": [],
+    "language": "英语",
+    "prerequisites": [],
+    "employmentRate": 0,
+    "averageSalary": "待查询",
+    "description": "制造工程硕士是麻省理工学院的优质专业项目，专业方向为机械工程，属于STEM类别。",
+    "projectInfo": {
+      "duration": "12个月",
+      "tuitionFee": "$44,720",
+      "startDate": "秋季",
+      "applicationDeadline": "2022-12-15 (Round 1)",
+      "projectCategory": "STEM",
+      "projectSize": "",
+      "programTracks": ""
+    },
+    "applicationRequirements": {
+      "gpaRequirement": "",
+      "academicBackground": "",
+      "languageRequirements": {
+        "托福": {
+          "accepted": "是",
+          "totalScore": "100",
+          "subScores": "/"
+        },
+        "雅思": {
+          "accepted": "是",
+          "totalScore": "7",
+          "subScores": "/"
+        },
+        "GMAT": {
+          "accepted": "否",
+          "totalScore": "/",
+          "subScores": "/"
+        },
+        "GRE": {
+          "accepted": "是",
+          "totalScore": "/",
+          "subScores": "/"
+        }
+      },
+      "applicationDeadlines": [
+        {
+          "date": "2022-12-15",
+          "round": "Round 1"
+        }
+      ]
+    },
+    "statistics": {
+      "averageGPA": "",
+      "internationalRatio": "",
+      "genderRatio": "",
+      "employmentRate": "",
+      "averageSalary": "",
+      "projectSize": ""
+    },
+    "detailUrl": "https://m.compassedu.hk/majr/73510",
+    "lastUpdated": "2025-08-02T08:40:08.358409",
+    "dataSource": "compassedu.hk",
+    "crawlTime": "2025-08-01 23:10:47"
+  }
+]

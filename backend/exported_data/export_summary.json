@@ -1,0 +1,32 @@
+{
+  "exportTime": "2025-08-03T11:41:56.517Z",
+  "outputDirectory": "/Users/suan/code/studyAbord/backend/exported_data",
+  "tables": {
+    "universities": {
+      "rowCount": 9,
+      "fileName": "universities.csv",
+      "exportTime": 19
+    },
+    "majors": {
+      "rowCount": 16,
+      "fileName": "majors.csv",
+      "exportTime": 2
+    },
+    "admission_cases": {
+      "rowCount": 20,
+      "fileName": "admission_cases.csv",
+      "exportTime": 13
+    },
+    "case_tags": {
+      "rowCount": 0,
+      "fileName": null,
+      "note": "表为空，未生成CSV文件"
+    },
+    "scraping_tasks": {
+      "rowCount": 0,
+      "fileName": null,
+      "note": "表为空，未生成CSV文件"
+    }
+  },
+  "totalRows": 45
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "8fc4c6d5-c6ea-4290-ba41-49659326a9c5",
+    "major_id": "test_mit_finance_001",
+    "academic_requirements": "[\"学士学位\",\"GPA 3.5以上\",\"GMAT 700+或GRE同等成绩\"]",
+    "language_requirements": "{\"ielts\":{\"total\":7,\"listening\":6.5,\"reading\":6.5,\"writing\":6.5,\"speaking\":6.5,\"required\":true},\"toefl\":{\"total\":100,\"requirements\":\"各部分不低于25分\",\"required\":true},\"gmat\":{\"required\":true,\"score\":\"700+\"},\"gre\":{\"required\":false,\"score\":\"可替代GMAT\"}}",
+    "work_experience": null,
+    "other_requirements": "[]",
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "a9197b2b-ae7c-4f92-8c33-f7764a799793",
+    "major_id": "test_stanford_cs_001",
+    "academic_requirements": "[\"计算机科学或相关专业学士学位\",\"GPA 3.7以上\",\"GRE成绩\"]",
+    "language_requirements": "{\"ielts\":{\"total\":7,\"required\":true},\"toefl\":{\"total\":100,\"required\":true},\"gre\":{\"required\":true,\"score\":\"建议320+\"}}",
+    "work_experience": null,
+    "other_requirements": "[]",
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  }
+]

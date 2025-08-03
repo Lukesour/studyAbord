@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ef459d41-80cc-4166-85ec-2949595c52d9",
+    "major_id": "test_mit_finance_001",
+    "transcripts": true,
+    "personal_statement": true,
+    "recommendation_letters": "{\"required\":true,\"count\":2,\"preferredSources\":[\"学术推荐人\",\"职业推荐人\"]}",
+    "resume": true,
+    "portfolio": null,
+    "writing_sample": null,
+    "interviews": "{\"required\":false,\"type\":\"可能需要面试\"}",
+    "additional_materials": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "27a90a85-c46a-401c-974f-30ae3243eb4e",
+    "major_id": "test_stanford_cs_001",
+    "transcripts": true,
+    "personal_statement": true,
+    "recommendation_letters": "{\"required\":true,\"count\":2,\"preferredSources\":[\"学术推荐人\",\"职业推荐人\"]}",
+    "resume": true,
+    "portfolio": null,
+    "writing_sample": null,
+    "interviews": "{\"required\":false,\"type\":\"可能需要面试\"}",
+    "additional_materials": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  }
+]

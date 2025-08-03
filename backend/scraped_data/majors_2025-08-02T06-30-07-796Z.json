@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-08-02T06:30:07.797Z",
+    "totalMajors": 0,
+    "config": {
+      "baseUrl": "https://m.compassedu.hk",
+      "majorListUrl": "https://m.compassedu.hk/major/0/1"
+    }
+  },
+  "summary": {
+    "totalMajorsFound": 0,
+    "totalMajorsProcessed": 0,
+    "successRate": 0,
+    "averageProcessingTime": 0,
+    "uniqueUniversities": 0,
+    "categoriesFound": []
+  },
+  "status": {
+    "isRunning": true,
+    "currentPhase": "majorDetails",
+    "progress": {
+      "totalMajors": 0,
+      "processedMajors": 0,
+      "successfulMajors": 0,
+      "failedMajors": 0
+    },
+    "errors": [],
+    "startTime": "2025-08-02T06:28:12.738Z"
+  },
+  "majors": []
+}

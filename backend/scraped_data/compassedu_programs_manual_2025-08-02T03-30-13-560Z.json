@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-08-02T03:30:13.560Z",
+    "totalPrograms": 3,
+    "source": "https://m.compassedu.hk",
+    "scraper": "ManualLoginScraper",
+    "version": "1.0",
+    "note": "Data scraped after manual login"
+  },
+  "programs": [
+    {
+      "programName": "金融硕士",
+      "university": "麻省理工学院",
+      "category": "",
+      "field": "",
+      "languageRequirements": [
+        {
+          "type": "托福",
+          "isAccepted": true,
+          "totalScore": "Optional"
+        },
+        {
+          "type": "雅思",
+          "isAccepted": true,
+          "totalScore": "Optional"
+        },
+        {
+          "type": "GMAT",
+          "isAccepted": true
+        },
+        {
+          "type": "GRE",
+          "isAccepted": true
+        }
+      ],
+      "applicationTimes": [
+        {
+          "deadline": "2025-01-03"
+        }
+      ],
+      "concentrations": [
+        {
+          "name": "Master of Finance"
+        },
+        {
+          "name": "Financial Engineering"
+        },
+        {
+          "name": "Corporate Finance"
+        },
+        {
+          "name": "Impact Finance"
+        },
+        {
+          "name": "const majorEname = \"Master of Finance\";"
+        }
+      ],
+      "detailUrl": "https://m.compassedu.hk/majr/65569",
+      "scrapedAt": "2025-08-02T03:29:42.775Z"
+    },
+    {
+      "programName": "计算科学与工程硕士",
+      "university": "麻省理工学院",
+      "category": "",
+      "field": "",
+      "languageRequirements": [
+        {
+          "type": "托福",
+          "isAccepted": false
+        },
+        {
+          "type": "雅思",
+          "isAccepted": true,
+          "totalScore": "7"
+        },
+        {
+          "type": "GMAT",
+          "isAccepted": false
+        },
+        {
+          "type": "GRE",
+          "isAccepted": true
+        }
+      ],
+      "applicationTimes": [
+        {
+          "deadline": "2023-12-15"
+        }
+      ],
+      "concentrations": [
+        {
+          "name": "MS in Computational Science and Engineering（暂停招生）"
+        },
+        {
+          "name": "const majorEname = \"MS in Computational Science and Engineering（暂停招生）\";"
+        }
+      ],
+      "detailUrl": "https://m.compassedu.hk/majr/72540",
+      "scrapedAt": "2025-08-02T03:29:58.207Z"
+    },
+    {
+      "programName": "商业分析硕士",
+      "university": "麻省理工学院",
+      "category": "",
+      "field": "",
+      "languageRequirements": [
+        {
+          "type": "托福",
+          "isAccepted": true
+        },
+        {
+          "type": "雅思",
+          "isAccepted": true
+        },
+        {
+          "type": "GMAT",
+          "isAccepted": true
+        },
+        {
+          "type": "GRE",
+          "isAccepted": true
+        }
+      ],
+      "applicationTimes": [
+        {
+          "deadline": "2025-01-03"
+        }
+      ],
+      "concentrations": [],
+      "detailUrl": "https://m.compassedu.hk/majr/65504",
+      "scrapedAt": "2025-08-02T03:30:13.556Z"
+    }
+  ]
+}

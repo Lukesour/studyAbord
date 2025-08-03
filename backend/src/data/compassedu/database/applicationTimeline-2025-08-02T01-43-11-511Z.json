@@ -1,0 +1,50 @@
+[
+  {
+    "id": "acd0c61e-298f-4808-a705-24caf3973167",
+    "major_id": "test_mit_finance_001",
+    "year": "2025Fall",
+    "round": "Round 1",
+    "open_date": null,
+    "deadline": "2024-10-15",
+    "decision_date": null,
+    "note": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "c1aaf20e-52b4-4088-9789-e9e071f324a9",
+    "major_id": "test_mit_finance_001",
+    "year": "2025Fall",
+    "round": "Round 2",
+    "open_date": null,
+    "deadline": "2024-12-15",
+    "decision_date": null,
+    "note": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "bf8f378a-259d-4016-a7d0-bbb7706e2f22",
+    "major_id": "test_mit_finance_001",
+    "year": "2025Fall",
+    "round": "Round 3",
+    "open_date": null,
+    "deadline": "2025-02-15",
+    "decision_date": null,
+    "note": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "9a00a5aa-a7a8-4f66-822f-638132b77677",
+    "major_id": "test_stanford_cs_001",
+    "year": "2025Fall",
+    "round": "Regular Decision",
+    "open_date": null,
+    "deadline": "2024-12-01",
+    "decision_date": null,
+    "note": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  }
+]

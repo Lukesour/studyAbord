@@ -1,0 +1,158 @@
+[
+  {
+    "id": "test_mit_finance_001",
+    "name": "麻省理工学院金融硕士",
+    "nameEn": "Master of Finance",
+    "universityName": "麻省理工学院",
+    "universityNameEn": "Massachusetts Institute of Technology",
+    "location": "马萨诸塞州",
+    "ranking": 1,
+    "projectIntro": "麻省理工学院金融硕士项目是世界顶级的金融教育项目，专注于培养金融领域的领导者。",
+    "majorDirection": "金融工程、投资管理、风险管理",
+    "projectCategory": "STEM",
+    "admissionTime": "秋季",
+    "duration": "12个月",
+    "tuition": "$80,000",
+    "projectSize": 120,
+    "averageGPA": 3.8,
+    "internationalStudentRatio": 40,
+    "genderRatio": "男女比例 6:4",
+    "employmentRate": 95,
+    "averageSalary": "$150,000",
+    "applicationRequirements": {
+      "academicRequirements": [
+        "学士学位",
+        "GPA 3.5以上",
+        "GMAT 700+或GRE同等成绩"
+      ],
+      "languageRequirements": {
+        "ielts": {
+          "total": 7,
+          "listening": 6.5,
+          "reading": 6.5,
+          "writing": 6.5,
+          "speaking": 6.5
+        },
+        "toefl": {
+          "total": 100,
+          "requirements": "各部分不低于25分"
+        },
+        "gmat": {
+          "required": true,
+          "score": "700+"
+        },
+        "gre": {
+          "required": false,
+          "score": "可替代GMAT"
+        }
+      }
+    },
+    "applicationTimeline": [
+      {
+        "year": "2025Fall",
+        "rounds": [
+          {
+            "round": "Round 1",
+            "deadline": "2024-10-15"
+          },
+          {
+            "round": "Round 2",
+            "deadline": "2024-12-15"
+          },
+          {
+            "round": "Round 3",
+            "deadline": "2025-02-15"
+          }
+        ]
+      }
+    ],
+    "coursework": [
+      "金融理论与实践",
+      "投资组合管理",
+      "衍生品定价",
+      "风险管理",
+      "公司金融",
+      "金融建模"
+    ],
+    "specializations": [
+      "金融工程",
+      "投资管理",
+      "风险管理"
+    ],
+    "detailUrl": "https://m.compassedu.hk/major/test/mit-finance",
+    "lastUpdated": "2025-08-02T01:43:11.507Z",
+    "screenshots": [
+      "test-mit-finance.png"
+    ]
+  },
+  {
+    "id": "test_stanford_cs_001",
+    "name": "斯坦福大学计算机科学硕士",
+    "nameEn": "Master of Science in Computer Science",
+    "universityName": "斯坦福大学",
+    "universityNameEn": "Stanford University",
+    "location": "加利福尼亚州",
+    "ranking": 2,
+    "projectIntro": "斯坦福大学计算机科学硕士项目是全球最顶尖的计算机科学教育项目之一。",
+    "majorDirection": "人工智能、机器学习、系统、理论计算机科学",
+    "projectCategory": "STEM",
+    "admissionTime": "秋季",
+    "duration": "18个月",
+    "tuition": "$75,000",
+    "projectSize": 200,
+    "averageGPA": 3.9,
+    "internationalStudentRatio": 45,
+    "genderRatio": "男女比例 7:3",
+    "employmentRate": 98,
+    "averageSalary": "$180,000",
+    "applicationRequirements": {
+      "academicRequirements": [
+        "计算机科学或相关专业学士学位",
+        "GPA 3.7以上",
+        "GRE成绩"
+      ],
+      "languageRequirements": {
+        "ielts": {
+          "total": 7
+        },
+        "toefl": {
+          "total": 100
+        },
+        "gre": {
+          "required": true,
+          "score": "建议320+"
+        }
+      }
+    },
+    "applicationTimeline": [
+      {
+        "year": "2025Fall",
+        "rounds": [
+          {
+            "round": "Regular Decision",
+            "deadline": "2024-12-01"
+          }
+        ]
+      }
+    ],
+    "coursework": [
+      "机器学习",
+      "深度学习",
+      "计算机视觉",
+      "自然语言处理",
+      "分布式系统",
+      "算法设计与分析"
+    ],
+    "specializations": [
+      "人工智能",
+      "机器学习",
+      "计算机系统",
+      "理论计算机科学"
+    ],
+    "detailUrl": "https://m.compassedu.hk/major/test/stanford-cs",
+    "lastUpdated": "2025-08-02T01:43:11.508Z",
+    "screenshots": [
+      "test-stanford-cs.png"
+    ]
+  }
+]

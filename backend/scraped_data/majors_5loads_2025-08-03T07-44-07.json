@@ -1,0 +1,4073 @@
+[
+  {
+    "id": "65569",
+    "title": "麻省理工学院金融硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/65569",
+    "projectInfo": {
+      "direction": "金融",
+      "category": "确认",
+      "admissionTime": "秋季",
+      "duration": "12或18个月",
+      "tuition": "80718美元/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "需要学习过线性代数、微积分、概率论、随机过程、统计学/计量经济学的课程与掌握计算机编程技能",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "MFin项目有四个Concentration",
+        "对应不同的选修课程",
+        "可根据个人兴趣选择其中之一。"
+      ],
+      "description": "时长可以选 12months或 18months，后者包括实习，有capital markets，corporate finance，fe，impact finance 4个track。在网申阶段就要"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:27:58.637Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/65569",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "72540",
+    "title": "麻省理工学院计算科学与工程硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/72540",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "确认",
+      "admissionTime": "秋季",
+      "duration": "两年",
+      "tuition": "28,795美元/学期"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "需要一些计算科学与工程 (CSE) 背景，并获得 CSE 学位。入学没有特定的先决条件课程。 但是，我们确实希望未来的学生在核心学科领域拥有坚实的基础，例如工程、材料科学、物理学或数学。 该项目技术性",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:28:06.430Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/72540",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "65504",
+    "title": "麻省理工学院商业分析硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/65504",
+    "projectInfo": {
+      "direction": "商业分析",
+      "category": "确认",
+      "admissionTime": "秋季",
+      "duration": "12个月",
+      "tuition": "82368美元"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "商业分析"
+      ],
+      "description": "课程是技术导向型，数学和计算机科学的权重会很大，要求也很高。秋季学期旨在提升学生的数学方法和大数据分析算法的专业技能，春季学期则注重培养学生具体的商业数据应用能力，让数据在商业环境落地，夏季学期则让学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:28:14.240Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/65504",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "71808",
+    "title": "麻省理工学院机械工程理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71808",
+    "projectInfo": {
+      "direction": "机械工程",
+      "category": "",
+      "admissionTime": "秋季",
+      "duration": "72units",
+      "tuition": "55510美元/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "机械工程"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:28:22.039Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71808",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "73510",
+    "title": "麻省理工学院制造工程硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/73510",
+    "projectInfo": {
+      "direction": "机械工程",
+      "category": "确认",
+      "admissionTime": "秋季",
+      "duration": "12个月",
+      "tuition": "44,720美元"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "所有即将入学的研究生，都必须参加学院的写作能力测试，该测试在入学前的夏季或秋季学期开始前（通常在 9 月）在线进行。根据结果，学生将 (a) 通过写作能力要求； (b) 必须在 1 月的独立活动期间参",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "机械工程"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:28:29.826Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/73510",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "71870",
+    "title": "麻省理工学院材料科学与工程理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71870",
+    "projectInfo": {
+      "direction": "材料",
+      "category": "",
+      "admissionTime": "秋季",
+      "duration": "1年",
+      "tuition": "55510美元/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "材料"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:28:37.873Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71870",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "71771",
+    "title": "麻省理工学院化学工程实践理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71771",
+    "projectInfo": {
+      "direction": "化工",
+      "category": "",
+      "admissionTime": "秋季",
+      "duration": "1年",
+      "tuition": "55510美元/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "化工"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:28:45.686Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71771",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "71967",
+    "title": "麻省理工学院土木与环境工程工学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71967",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "s (DSES)",
+      "admissionTime": "秋季",
+      "duration": "90学分",
+      "tuition": "55510美元/学年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "MEng in CEE项目有三个Track",
+        "对应不同的选修课程",
+        "可根据个人兴趣选择其中之一。"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:28:53.458Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71967",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "71968",
+    "title": "麻省理工学院土木与环境工程理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/71968",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "秋季",
+      "duration": "66学分",
+      "tuition": "55510美元/学年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:29:01.300Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/71968",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "72539",
+    "title": "麻省理工学院房地产开发硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/72539",
+    "projectInfo": {
+      "direction": "房地产",
+      "category": "",
+      "admissionTime": "秋季",
+      "duration": "一年",
+      "tuition": "57,590美元"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "成功的申请者通常会完成一门学科的本科或研究生学位，作为从事房地产工作的基础。 传统上相关的学科包括：工程、建筑、建筑、规划、经济学、金融、商业和法律。",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "房地产"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:29:09.119Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/72539",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "75196",
+    "title": "麻省理工学院工商管理硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75196",
+    "projectInfo": {
+      "direction": "工商管理",
+      "category": "确认",
+      "admissionTime": "秋季",
+      "duration": "2年",
+      "tuition": "84200美元/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "工商管理"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:29:16.930Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75196",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "72113",
+    "title": "麻省理工学院运筹学理学硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/72113",
+    "projectInfo": {
+      "direction": "数学",
+      "category": "",
+      "admissionTime": "秋季",
+      "duration": "2年",
+      "tuition": "27755美元/学期"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "数学"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:29:24.777Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/72113",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "73511",
+    "title": "麻省理工学院科技政策硕士",
+    "university": "麻省理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/73511",
+    "projectInfo": {
+      "direction": "其他工科",
+      "category": "确认",
+      "admissionTime": "秋季",
+      "duration": "2年",
+      "tuition": "115,180美元"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "正式成绩单邮寄至MIT Technology and Policy Program",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "其他工科"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:29:32.569Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/73511",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "62381",
+    "title": "帝国理工学院金融科技理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62381",
+    "projectInfo": {
+      "direction": "金工金数",
+      "category": "atic Trading Strategies",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "47500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "金工金数"
+      ],
+      "description": "会计入门"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": "服务，商学院也有自己专有的，所以对于商学院的学生来说，在职业发展上获得的帮助远远超过其他学院。在ICBS，工作日每天都会有career office安排的培训，如模拟面试、简历修改等，每周也都会收到学"
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:29:40.415Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62381",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50104",
+    "title": "帝国理工学院数学与金融理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50104",
+    "projectInfo": {
+      "direction": "金工金数",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43400英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "金工金数"
+      ],
+      "description": "C++计算"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:29:48.218Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50104",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50124",
+    "title": "帝国理工学院风险管理与金融工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50124",
+    "projectInfo": {
+      "direction": "金工金数",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "47500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "金工金数"
+      ],
+      "description": "会计入门"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": "的咨询。IC校园内也有有一些企业来招聘，有专门的宣讲会或者career fair。对于研究生来说，求职是你一进学校就需要考虑的事情，如果你不想毕业找不到工作的话，那么进入校园的第一次秋招就是你找实习和"
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:29:56.039Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50124",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50116",
+    "title": "帝国理工学院气候变化、管理与金融理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50116",
+    "projectInfo": {
+      "direction": "金融",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "金融"
+      ],
+      "description": "商业经济、气候变化和环境"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:30:03.916Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50116",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50118",
+    "title": "帝国理工学院金融学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50118",
+    "projectInfo": {
+      "direction": "金融",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "47500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "金融"
+      ],
+      "description": "会计入门"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:30:11.761Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50118",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50119",
+    "title": "帝国理工学院金融与会计理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50119",
+    "projectInfo": {
+      "direction": "金融",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "47500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "金融"
+      ],
+      "description": "会计与估价"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:30:19.583Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50119",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50122",
+    "title": "帝国理工学院投资与财富管理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50122",
+    "projectInfo": {
+      "direction": "金融",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "47500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "金融"
+      ],
+      "description": "会计入门"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:30:27.455Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50122",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50087",
+    "title": "帝国理工学院金属与能源金融理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50087",
+    "projectInfo": {
+      "direction": "金融",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "46600英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "金融"
+      ],
+      "description": "管理与商业"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:30:35.371Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50087",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50079",
+    "title": "帝国理工学院高级计算理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50079",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ],
+      "description": "序言简介"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:30:43.263Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50079",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "62383",
+    "title": "帝国理工学院人工智能理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62383",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "s and Deep Learning",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ],
+      "description": "社会道德、隐私、人工智能"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:30:51.093Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62383",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "75216",
+    "title": "帝国理工学院人工智能应用与创新理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75216",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "内容的学位背景成功的申请者必须拥有STEM专业的学位，有数学（线性代数）和统计学背景，有Java、Python、C或类似语言的编程经验",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ],
+      "description": "关于人工智能风险和伦理的小组项目"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:30:58.974Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75216",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50086",
+    "title": "帝国理工学院计算理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50086",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ],
+      "description": "计算机体系结构"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:31:06.821Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50086",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50080",
+    "title": "帝国理工学院计算（人工智能与机器学习）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50080",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "s and Deep Learning",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ],
+      "description": "序言"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:31:14.630Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50080",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50081",
+    "title": "帝国理工学院计算（管理与金融）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50081",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "Performance Engineering",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ],
+      "description": "计算金融学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:31:22.598Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50081",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50083",
+    "title": "帝国理工学院计算（安全与可靠性）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50083",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "Performance Engineering",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ],
+      "description": "计算科学理学硕士个人项目"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:31:30.385Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50083",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50084",
+    "title": "帝国理工学院计算（软件工程）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50084",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "s for Programming Languages",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ],
+      "description": "高级数据库"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:31:38.232Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50084",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50085",
+    "title": "帝国理工学院计算机（视觉运算与机器人学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50085",
+    "projectInfo": {
+      "direction": "计算机",
+      "category": "s and Deep Learning",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "计算机"
+      ],
+      "description": "计算机视觉"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:31:46.103Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50085",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50115",
+    "title": "帝国理工学院商业分析理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50115",
+    "projectInfo": {
+      "direction": "商业分析",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "商业分析"
+      ],
+      "description": "商业分析"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:31:54.380Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50115",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50117",
+    "title": "帝国理工学院商业经济与战略理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50117",
+    "projectInfo": {
+      "direction": "经济",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "经济"
+      ],
+      "description": "会计"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:32:02.264Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50117",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50090",
+    "title": "帝国理工学院模拟与数字集成电路设计理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50090",
+    "projectInfo": {
+      "direction": "电气电子",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "，并部分满足注册为特许工程师（CEng）的学术要求。招生特点：申请人需要有电气/电子工程或具有大量电气/电子工程组成部分的相关学科的一等荣誉（总分至少75%）。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "电气电子"
+      ],
+      "description": "模拟集成电路和系统"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:32:10.154Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50090",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "62989",
+    "title": "帝国理工学院应用机器学习理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62989",
+    "projectInfo": {
+      "direction": "电气电子",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "电气电子"
+      ],
+      "description": "机器学习"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": "方向是从事智能信号和数据处理的设计、建模、分析和控制领域（将机器学习应用于电气工程，应用应用领域包括机器人、计算机视觉、仿生学习、通信和信号处理）的职业或继续攻读博士学位。"
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:32:18.005Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62989",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50091",
+    "title": "帝国理工学院通信与信号处理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50091",
+    "projectInfo": {
+      "direction": "电气电子",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "电气电子"
+      ],
+      "description": "高级传播理论"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:32:25.860Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50091",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50092",
+    "title": "帝国理工学院控制与优化理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50092",
+    "projectInfo": {
+      "direction": "电气电子",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "电气电子"
+      ],
+      "description": "C1实验室"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:32:33.743Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50092",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50093",
+    "title": "帝国理工学院未来电网理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50093",
+    "projectInfo": {
+      "direction": "电气电子",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。就业服务：学生可以在电力工程行业、网络运营商、设备制造商和咨询公司就业。也可以继续攻读博士。招生特点：申请者需要具备电气/电子工程或具有大量电气/电子工程成分的相关学科背景。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "电气电子"
+      ],
+      "description": "直流输电技术与控制"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:32:41.544Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50093",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "75221",
+    "title": "帝国理工学院传感器系统工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75221",
+    "projectInfo": {
+      "direction": "电气电子",
+      "category": "s Engineering",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "电气电子"
+      ],
+      "description": "传感器"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:32:49.367Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75221",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50055",
+    "title": "帝国理工学院航空学、流量管理与流体结构相互作用高级计算方法理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50055",
+    "projectInfo": {
+      "direction": "机械工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "机械工程"
+      ],
+      "description": "流体动力学导论"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:32:57.223Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50055",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50107",
+    "title": "帝国理工学院高级机械工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50107",
+    "projectInfo": {
+      "direction": "机械工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "机械工程"
+      ],
+      "description": "飞机发动机技术"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:33:05.177Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50107",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "62384",
+    "title": "帝国理工学院可持续基础设施高级材料理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62384",
+    "projectInfo": {
+      "direction": "材料",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "材料"
+      ],
+      "description": "可持续性发展"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:33:14.116Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62384",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50101",
+    "title": "帝国理工学院高级材料科学与工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50101",
+    "projectInfo": {
+      "direction": "材料",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "材料"
+      ],
+      "description": "材料特性"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:33:22.363Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50101",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50056",
+    "title": "帝国理工学院复合材料：高级复合材料科学、技术与工程应用理学硕士",
+    "university": "帝国理工学院复合材料",
+    "detailUrl": "https://m.compassedu.hk/majr/50056",
+    "projectInfo": {
+      "direction": "材料",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "材料"
+      ],
+      "description": "修订压力分析"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:33:30.683Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50056",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50125",
+    "title": "帝国理工学院战略营销理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50125",
+    "projectInfo": {
+      "direction": "市场营销",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "市场营销"
+      ],
+      "description": "应用战略营销报告"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:33:38.845Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50125",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50058",
+    "title": "帝国理工学院高级化学工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50058",
+    "projectInfo": {
+      "direction": "化工",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "化工"
+      ],
+      "description": "高级工艺设计"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:33:46.915Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50058",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50059",
+    "title": "帝国理工学院高级化学工程与生物技术理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50059",
+    "projectInfo": {
+      "direction": "化工",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "化工"
+      ],
+      "description": "高级工艺设计"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:33:54.985Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50059",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50060",
+    "title": "帝国理工学院机器学习与过程系统工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50060",
+    "projectInfo": {
+      "direction": "化工",
+      "category": "s Engineering",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "化工"
+      ],
+      "description": "高级工艺设计"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:34:03.006Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50060",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50057",
+    "title": "帝国理工学院生物医学工程（生物材料）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50057",
+    "projectInfo": {
+      "direction": "生物工程",
+      "category": "s Physiology",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物工程"
+      ],
+      "description": "生物医学影像"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:34:11.179Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50057",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74633",
+    "title": "帝国理工学院生物医学工程（生物力学与力学生物学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74633",
+    "projectInfo": {
+      "direction": "生物工程",
+      "category": "s Physiology",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物工程"
+      ],
+      "description": "期刊俱乐部"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:34:19.199Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74633",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74634",
+    "title": "帝国理工学院生物医学工程（计算生物工程）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74634",
+    "projectInfo": {
+      "direction": "生物工程",
+      "category": "s Physiology",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物工程"
+      ],
+      "description": "期刊俱乐部"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:34:27.150Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74634",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74635",
+    "title": "帝国理工学院生物医学工程（医学物理）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74635",
+    "projectInfo": {
+      "direction": "生物工程",
+      "category": "s Physiology",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物工程"
+      ],
+      "description": "期刊俱乐部"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:34:35.013Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74635",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74636",
+    "title": "帝国理工学院生物医学工程（神经技术）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74636",
+    "projectInfo": {
+      "direction": "生物工程",
+      "category": "s Physiology",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物工程"
+      ],
+      "description": "期刊俱乐部"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:34:42.866Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74636",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66646",
+    "title": "帝国理工学院生物医学工程学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66646",
+    "projectInfo": {
+      "direction": "生物工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物工程"
+      ],
+      "description": "生物医学工程基础"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:34:50.755Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66646",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "61324",
+    "title": "帝国理工学院人类与生物机器人理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/61324",
+    "projectInfo": {
+      "direction": "生物工程",
+      "category": "s Physiology",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物工程"
+      ],
+      "description": "人类神经机械控制和学习"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:34:58.670Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/61324",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50062",
+    "title": "帝国理工学院混凝土结构理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50062",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "预应力混凝土"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:35:06.664Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50062",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50064",
+    "title": "帝国理工学院地震工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50064",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "有限元分析"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:35:14.558Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50064",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "61325",
+    "title": "帝国理工学院近海、沿海与建筑环境工程流体力学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/61325",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "海气相互作用动力学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:35:22.574Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/61325",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50067",
+    "title": "帝国理工学院通用结构工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50067",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "钢筋混凝土I"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:35:30.513Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50067",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "75483",
+    "title": "帝国理工学院通用结构工程与数据科学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75483",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具有丰富相关行业经验的申请人在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "-"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "钢筋混凝土1"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:35:38.369Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75483",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74781",
+    "title": "帝国理工学院岩土与地震工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74781",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "渗漏与固结"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:35:46.372Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74781",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74782",
+    "title": "帝国理工学院岩土与地质环境工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74782",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "渗漏与固结"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:35:54.190Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74782",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74783",
+    "title": "帝国理工学院岩土与地质工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74783",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "渗漏与固结"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:36:02.094Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74783",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74784",
+    "title": "帝国理工学院岩土工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74784",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "渗漏与固结"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:36:10.014Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74784",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74785",
+    "title": "帝国理工学院岩土工程与数据科学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74785",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具有丰富相关行业经验的申请者，在完成“特殊资格考试”（SQE）后，可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "渗流与加固"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:36:17.871Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74785",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "75218",
+    "title": "帝国理工学院岩土工程与海洋可再生能源理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75218",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具有丰富相关行业经验的申请人，在完成“特殊资格考试”(SQE)后，可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "加固和渗流"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:36:25.801Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75218",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50075",
+    "title": "帝国理工学院钢结构设计理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50075",
+    "projectInfo": {
+      "direction": "土木工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "土木工程"
+      ],
+      "description": "钢构件"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:36:33.705Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50075",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50123",
+    "title": "帝国理工学院管理学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50123",
+    "projectInfo": {
+      "direction": "管理",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "44000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "管理"
+      ],
+      "description": "会计"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:36:41.608Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50123",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74787",
+    "title": "帝国理工学院清洁技术创新理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74787",
+    "projectInfo": {
+      "direction": "环境工程",
+      "category": "s",
+      "admissionTime": "10月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "环境工程"
+      ],
+      "description": "清洁技术创新项目第 1 部分：构思、设计方法和原型制作"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:36:49.540Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74787",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "67742",
+    "title": "帝国理工学院保护科学与实践理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/67742",
+    "projectInfo": {
+      "direction": "环境工程",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "33100英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "环境工程"
+      ],
+      "description": "生物多样性保护的过去、现在与未来概论"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:36:57.459Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/67742",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50065",
+    "title": "帝国理工学院环境工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50065",
+    "projectInfo": {
+      "direction": "环境工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "环境工程"
+      ],
+      "description": "高级水和废水处理"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:37:05.347Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50065",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74786",
+    "title": "帝国理工学院环境工程与数据科学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74786",
+    "projectInfo": {
+      "direction": "环境工程",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具有丰富相关行业经验的申请人在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "环境工程"
+      ],
+      "description": "环境流体力学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:37:13.363Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74786",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50053",
+    "title": "帝国理工学院环境技术理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50053",
+    "projectInfo": {
+      "direction": "环境工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "33100英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "环境工程"
+      ],
+      "description": "核心环境技术"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:37:21.349Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50053",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50069",
+    "title": "帝国理工学院水文学与水资源管理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50069",
+    "projectInfo": {
+      "direction": "环境工程",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "环境工程"
+      ],
+      "description": "农业和水"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:37:29.307Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50069",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50120",
+    "title": "帝国理工学院创新、创业与管理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50120",
+    "projectInfo": {
+      "direction": "创业与创新",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "创业与创新"
+      ],
+      "description": "会计和企业报告分析"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:37:37.153Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50120",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "62662",
+    "title": "帝国理工学院工商管理硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62662",
+    "projectInfo": {
+      "direction": "工商管理",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "73000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "工商管理"
+      ],
+      "description": "会计"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": "以及国际工作经验的申请者，帝国理工学院全日制MBA学生入学时平均具备5年工作经验"
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:37:45.104Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62662",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "75217",
+    "title": "帝国理工学院可再生能源与人工智能和数据科学理学硕士（地质学与地球物理学）",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75217",
+    "projectInfo": {
+      "direction": "能源",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "能源"
+      ],
+      "description": "Python中的数值编程"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:37:53.046Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75217",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50108",
+    "title": "帝国理工学院可持续能源未来理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50108",
+    "projectInfo": {
+      "direction": "能源",
+      "category": "s Technology",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "能源"
+      ],
+      "description": "生物能源"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:38:00.881Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50108",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50054",
+    "title": "帝国理工学院高级航空工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50054",
+    "projectInfo": {
+      "direction": "航空工程",
+      "category": "s Engineering",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "航空工程"
+      ],
+      "description": "航空结构"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:38:08.721Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50054",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "67744",
+    "title": "帝国理工学院地球能源（机器学习与数据科学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/67744",
+    "projectInfo": {
+      "direction": "地球科学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "地球科学"
+      ],
+      "description": "Python数控编程"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:38:16.713Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/67744",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50077",
+    "title": "帝国理工学院运输理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50077",
+    "projectInfo": {
+      "direction": "交通运输",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "交通运输"
+      ],
+      "description": "定量方法"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:38:24.598Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50077",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74529",
+    "title": "帝国理工学院数据科学的运输理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74529",
+    "projectInfo": {
+      "direction": "交通运输",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "交通运输"
+      ],
+      "description": "交通基础设施及其背景"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:38:32.493Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74529",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "62061",
+    "title": "帝国理工学院公共健康硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62061",
+    "projectInfo": {
+      "direction": "公共卫生",
+      "category": "s Development",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "公共卫生"
+      ],
+      "description": "统计思维与数据分析导论"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:38:40.393Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62061",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "62059",
+    "title": "帝国理工学院流行病学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62059",
+    "projectInfo": {
+      "direction": "公共卫生",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "公共卫生"
+      ],
+      "description": "传染病模型简介"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:38:48.239Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62059",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50121",
+    "title": "帝国理工学院全球健康管理理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50121",
+    "projectInfo": {
+      "direction": "公共卫生",
+      "category": "s, Policy and Financing",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42500英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-08-23"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "公共卫生"
+      ],
+      "description": "健康行为科学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:38:56.101Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50121",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66645",
+    "title": "帝国理工学院心血管与呼吸保健理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66645",
+    "projectInfo": {
+      "direction": "医学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备大量相关临床经验的申请者可能在完成“特殊情况程序”后被录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "医学"
+      ],
+      "description": "心血管和呼吸科学基础"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:39:03.987Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66645",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66648",
+    "title": "帝国理工学院基因、药物与干细胞 - 新疗法理学硕士",
+    "university": "帝国理工学院基因、药物与干细胞",
+    "detailUrl": "https://m.compassedu.hk/majr/66648",
+    "projectInfo": {
+      "direction": "药学",
+      "category": "Cells - Novel Therapies",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "药学"
+      ],
+      "description": "证据、信息与沟通"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:39:12.125Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66648",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66649",
+    "title": "帝国理工学院基因组医学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66649",
+    "projectInfo": {
+      "direction": "医学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "医学"
+      ],
+      "description": "人类遗传学与基因组学基础"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:39:19.947Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66649",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66652",
+    "title": "帝国理工学院医学超声（超声心电图）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66652",
+    "projectInfo": {
+      "direction": "医学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "医学"
+      ],
+      "description": "超声波物理学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:39:27.823Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66652",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74505",
+    "title": "帝国理工学院医学超声（血管）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/74505",
+    "projectInfo": {
+      "direction": "医学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "医学"
+      ],
+      "description": "超声波物理学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:39:35.617Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74505",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50126",
+    "title": "帝国理工学院科学传播理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50126",
+    "projectInfo": {
+      "direction": "科学传播",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "29700英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2023-10-02"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "科学传播"
+      ],
+      "description": "核心实用"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:39:43.483Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50126",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50127",
+    "title": "帝国理工学院科学媒体制作理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50127",
+    "projectInfo": {
+      "direction": "科学传播",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "29700英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2023-10-02"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "科学传播"
+      ],
+      "description": "核心实用"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:39:51.306Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50127",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50114",
+    "title": "帝国理工学院创新设计工程文学/理学硕士（帝国理工学院-皇家艺术学院联合开设）",
+    "university": "帝国理工学院创新设计工程文学/理学硕士（帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50114",
+    "projectInfo": {
+      "direction": "其他工科",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "2年",
+      "tuition": "38600英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "其他工科"
+      ],
+      "description": "颠覆性市场创新"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:39:59.212Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50114",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50094",
+    "title": "帝国理工学院应用生物科学与生物技术理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50094",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "38600英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "应用生物科学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:40:07.222Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50094",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "61326",
+    "title": "帝国理工学院应用计算科学与工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/61326",
+    "projectInfo": {
+      "direction": "数据科学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "数据科学"
+      ],
+      "description": "高级程序设计"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:40:15.118Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/61326",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66644",
+    "title": "帝国理工学院应用基因组学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66644",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "atic Review",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "多组学研究导论"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:40:22.978Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66644",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50103",
+    "title": "帝国理工学院应用数学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50103",
+    "projectInfo": {
+      "direction": "数学",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "35700英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "数学"
+      ],
+      "description": "高级动力系统"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:40:30.980Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50103",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "74788",
+    "title": "帝国理工学院生物科学未来：沟通、创新与创业理学硕士",
+    "university": "帝国理工学院生物科学未来",
+    "detailUrl": "https://m.compassedu.hk/majr/74788",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "生物科学创新"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:40:38.844Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/74788",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "75219",
+    "title": "帝国理工学院设计工程理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75219",
+    "projectInfo": {
+      "direction": "其他工科",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "其他工科"
+      ],
+      "description": "背景下的设计工程"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:40:46.699Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75219",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "75220",
+    "title": "帝国理工学院设计与行为科学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/75220",
+    "projectInfo": {
+      "direction": "其他工科",
+      "category": "创新者提供设计以人为本的产品和战略的技能和知识。通过学习将设计方法与行为科学相结合的混合方法，学生将开发一系列创新和解决问题的技能。学生将与来自科学和工程背景的人一起学习，将自己的知识应用于复杂社会技",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "42900英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "其他工科"
+      ],
+      "description": "行为科学设计导论"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:40:54.561Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/75220",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "67743",
+    "title": "帝国理工学院数字化学和人工智能与自动化理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/67743",
+    "projectInfo": {
+      "direction": "化学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "41300英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "化学"
+      ],
+      "description": "化学数据分析"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:41:02.674Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/67743",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66647",
+    "title": "帝国理工学院环境数据科学与机器学习理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66647",
+    "projectInfo": {
+      "direction": "数据科学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "43800英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "数据科学"
+      ],
+      "description": "现代编程方法"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:41:10.539Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66647",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "62060",
+    "title": "帝国理工学院健康数据分析与机器学习理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/62060",
+    "projectInfo": {
+      "direction": "数据科学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "数据科学"
+      ],
+      "description": "临床数据管理"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:41:18.489Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62060",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66650",
+    "title": "帝国理工学院人类分子遗传学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66650",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备丰富相关行业经验的申请者在完成“特殊资格考试”（SQE）后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "分子遗传学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:41:26.353Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66650",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66651",
+    "title": "帝国理工学院免疫学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66651",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "免疫学原理"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:41:34.262Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66651",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50096",
+    "title": "帝国理工学院生命星球（生态学与进化论计算方法）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50096",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "34250英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "生物计算训练营"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:41:42.150Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50096",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50098",
+    "title": "帝国理工学院生命星球（生态应用）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50098",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "34250英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "R语言中的统计学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:41:50.042Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50098",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50099",
+    "title": "帝国理工学院生命星球（生态学、进化与保护）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50099",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "34250英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "R语言中的统计学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:41:58.017Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50099",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66653",
+    "title": "帝国理工学院病毒分子生物学与病理学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66653",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "病毒分子生物学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:42:06.097Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66653",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66654",
+    "title": "帝国理工学院分子医学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66654",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "s",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "分子与细胞系统"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:42:13.993Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66654",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50109",
+    "title": "帝国理工学院光学与光子学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50109",
+    "projectInfo": {
+      "direction": "物理",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "38300英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "但具备大量相关行业经验的申请者在完成特殊资格考试后可能会被例外录取",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "物理"
+      ],
+      "description": "最终项目"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:42:21.894Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50109",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50110",
+    "title": "帝国理工学院物理学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50110",
+    "projectInfo": {
+      "direction": "物理",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "37000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "物理"
+      ],
+      "description": "高级古典物理学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:42:30.259Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50110",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66655",
+    "title": "帝国理工学院物理学与扩展研究理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66655",
+    "projectInfo": {
+      "direction": "物理",
+      "category": "s I: Cold atomic systems",
+      "admissionTime": "9月",
+      "duration": "2年",
+      "tuition": "26100英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "物理"
+      ],
+      "description": "高级经典物理学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:42:43.235Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66655",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66656",
+    "title": "帝国理工学院物理学与量子动力学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66656",
+    "projectInfo": {
+      "direction": "物理",
+      "category": "s I: Cold atomic systems",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "37000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "物理"
+      ],
+      "description": "高级经典物理学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:43:09.097Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66656",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50105",
+    "title": "帝国理工学院纯数学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50105",
+    "projectInfo": {
+      "direction": "数学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "35700英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "数学"
+      ],
+      "description": "代数几何"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:43:17.268Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50105",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50111",
+    "title": "帝国理工学院量子场与基本力理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50111",
+    "projectInfo": {
+      "direction": "物理",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "37000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "物理"
+      ],
+      "description": "独立研究项目"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:43:25.290Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50111",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66657",
+    "title": "帝国理工学院生殖与发育生物学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66657",
+    "projectInfo": {
+      "direction": "生物",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "45000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "生物"
+      ],
+      "description": "从性腺到配子"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:43:33.338Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66657",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "62663",
+    "title": "帝国理工学院安全与弹性：科学与技术理学硕士",
+    "university": "帝国理工学院安全与弹性",
+    "detailUrl": "https://m.compassedu.hk/majr/62663",
+    "projectInfo": {
+      "direction": "物理",
+      "category": "毕业生和安全专业人员设计的课程研究全球化世界中对安全和弹性反应的日益增长的需求。技术使用的增长促使人们需要具备弹性——即社会及其组织通过理解风险来适应压力的能力。毕业后学生将具备行业所需技能，在不断增",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "37000英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "物理"
+      ],
+      "description": "环境安全"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:43:41.316Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/62663",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "50106",
+    "title": "帝国理工学院统计学理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/50106",
+    "projectInfo": {
+      "direction": "数学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "35700英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "数学"
+      ],
+      "description": "应用统计学"
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:43:49.260Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/50106",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66658",
+    "title": "帝国理工学院统计学（应用统计学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66658",
+    "projectInfo": {
+      "direction": "数学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "35700英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "数学"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:43:57.198Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66658",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  },
+  {
+    "id": "66659",
+    "title": "帝国理工学院统计学（生物统计学）理学硕士",
+    "university": "帝国理工学院",
+    "detailUrl": "https://m.compassedu.hk/majr/66659",
+    "projectInfo": {
+      "direction": "数学",
+      "category": "",
+      "admissionTime": "9月",
+      "duration": "1年",
+      "tuition": "35700英镑/年"
+    },
+    "applicationRequirements": {
+      "languageRequirements": [],
+      "academicRequirements": "。",
+      "applicationDeadlines": "2024-09-27"
+    },
+    "curriculum": {
+      "coreSubjects": [],
+      "specializations": [
+        "数学"
+      ]
+    },
+    "additionalInfo": {
+      "programDescription": "专业方向",
+      "careerProspects": ""
+    },
+    "metadata": {
+      "scrapedAt": "2025-08-03T07:44:05.076Z",
+      "sourceUrl": "https://m.compassedu.hk/majr/66659",
+      "extractionMethod": "enhanced_scraper_v2"
+    }
+  }
+]

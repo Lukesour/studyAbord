@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-08-02T03:21:10.484Z",
+    "totalPrograms": 3,
+    "source": "https://m.compassedu.hk",
+    "scraper": "ImprovedCompassEduScraper"
+  },
+  "programs": [
+    {
+      "programName": "所属学校",
+      "university": "未知学校",
+      "category": "",
+      "field": "",
+      "languageRequirements": [],
+      "applicationTimes": [
+        {
+          "deadline": "2025-01-03"
+        }
+      ],
+      "concentrations": [],
+      "detailUrl": "https://m.compassedu.hk/majr/65569",
+      "scrapedAt": "2025-08-02T03:20:40.800Z"
+    },
+    {
+      "programName": "所属学校",
+      "university": "未知学校",
+      "category": "",
+      "field": "",
+      "languageRequirements": [],
+      "applicationTimes": [
+        {
+          "deadline": "2023-12-15"
+        }
+      ],
+      "concentrations": [],
+      "detailUrl": "https://m.compassedu.hk/majr/72540",
+      "scrapedAt": "2025-08-02T03:20:55.663Z"
+    },
+    {
+      "programName": "所属学校",
+      "university": "未知学校",
+      "category": "",
+      "field": "",
+      "languageRequirements": [],
+      "applicationTimes": [
+        {
+          "deadline": "2025-01-03"
+        }
+      ],
+      "concentrations": [],
+      "detailUrl": "https://m.compassedu.hk/majr/65504",
+      "scrapedAt": "2025-08-02T03:21:10.481Z"
+    }
+  ]
+}

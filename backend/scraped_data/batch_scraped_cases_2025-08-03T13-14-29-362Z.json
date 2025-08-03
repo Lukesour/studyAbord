@@ -1,0 +1,423 @@
+{
+  "metadata": {
+    "scrapedAt": "2025-08-03T13:14:29.362Z",
+    "totalCases": 10,
+    "failedCases": 0,
+    "duration": 92218,
+    "batchSize": 10,
+    "saveToDatabase": true,
+    "statistics": {
+      "universitiesFound": 3,
+      "majorsFound": 7,
+      "offerCases": 10,
+      "totalCases": 10
+    }
+  },
+  "cases": [
+    {
+      "id": "case_1",
+      "title": "香港城市大学电脑科学理学硕士（CityU-DG）研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42866",
+      "university": "香港城市大学",
+      "major": "电脑科学理学硕士（CityU-DG）",
+      "studentBackground": "香港城市大学电脑科学理学硕士（CityU-DG）研究生offer一枚\n\n\n\n      北京邮电大学 物联网工程 已毕业，GPA76",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "Z同学",
+      "basicBackground": "已毕业，GPA76",
+      "gpa": 76,
+      "mainExperiences": [
+        "2. 中国移动通信集团政企事业部dict支撑中心运维工程师",
+        "香港城市大学电脑科学理学硕士（CityU-DG）研究生offer一枚",
+        "1. 酒泉钢铁集团公司(中国500强）信息自动化分公司开发项目程序员",
+        "7. 论文《企业大数据应用现状与实施策略探索》",
+        "<p>香港城市大学（东莞）电脑科学理学硕士项目旨在为计算机科学领域培养专业人才",
+        "学科建设涵盖计算机科学的重要领域，尤其在人工智能、云计算、信息安全、多媒体计算和软件工程等领域，具有世界一流的研究积累和影响力，并得到了众多知名企业如Google、Microsoft、腾讯、华为等的长期合作与支持",
+        "香港城市大学（东莞）电脑科学理学硕士项目旨在为计算机科学领域培养专业人才",
+        "学科建设涵盖计算机科学的重要领域，尤其在人工智能、云计算、信息安全、多媒体计算和软件工程等领域，具有世界一流的研究积累和影响力，并得到了众多知名企业如Google、Microsoft、腾讯、华为等的长期合作与支持",
+        "香港城市大学电脑科学理学硕士（CityU-DG）研究生offer一枚",
+        "香港城市大学电脑科学理学硕士（CityU-DG）研究生offer一枚"
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 76
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:13:11.392Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42866",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    },
+    {
+      "id": "case_2",
+      "title": "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42862",
+      "university": "香港城市大学",
+      "major": "电子资讯工程学理学硕士（CityU-DG）",
+      "studentBackground": "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚\n\n\n\n      深圳大学 自动化 已毕业，GPA75.3，雅思6.5",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "H同学",
+      "basicBackground": "已毕业，GPA75.3",
+      "gpa": 75.3,
+      "mainExperiences": [
+        "1. 某基地工业自动化控制培训中心PLC实习组实习生",
+        "2. 某科技公司研发部门助理工程师",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "累计助力100+学生斩获NUS、HKU、LSE、UCL等名校热门项目录取",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "const title = \"香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚\""
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 75.3
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:13:18.544Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42862",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    },
+    {
+      "id": "case_3",
+      "title": "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42860",
+      "university": "香港城市大学",
+      "major": "电子资讯工程学理学硕士（CityU-DG）",
+      "studentBackground": "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚\n\n\n\n      北京邮电大学 物联网工程 已毕业，GPA76",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "Z同学",
+      "basicBackground": "已毕业，GPA76",
+      "gpa": 76,
+      "mainExperiences": [
+        "2. 中国移动通信集团政企事业部dict支撑中心运维工程师",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "1. 酒泉钢铁集团公司(中国500强）信息自动化分公司开发项目程序员",
+        "7. 论文《企业大数据应用现状与实施策略探索》",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚",
+        "const title = \"香港城市大学电子资讯工程学理学硕士（CityU-DG）研究生offer一枚\""
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 76
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:13:25.741Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42860",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    },
+    {
+      "id": "case_4",
+      "title": "悉尼大学数据科学硕士研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42859",
+      "university": "悉尼大学",
+      "major": "数据科学硕士",
+      "studentBackground": "悉尼大学数据科学硕士研究生offer一枚\n\n\n\n      南京信息工程大学 数据科学与大数据技术（中外合作办学） 应届生，GPA83.37，雅思6.5",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "L同学",
+      "basicBackground": "应届生，GPA83.37",
+      "gpa": 83.37,
+      "mainExperiences": [
+        "1. 某网络科技（上海）有限公司数据分析实习生",
+        "2. 某商贸（上海）有限公司Financial analysis助理",
+        "悉尼大学数据科学硕士研究生offer一枚",
+        "6. 云计算环境下的高容量密文域图像可逆信息隐藏研究",
+        "7. 论文《An Investigation of Multifactor Single-Objective Optimization Based on Simulated Annealing Algorithm》",
+        "- 具有悉尼大学颁发的数据科学研究生文凭或同等学历，平均学分至少达到65%",
+        "- 完成悉尼大学数据科学研究生文凭或研究生证书的24个学分，平均学分至少达到65%，24个学分必须包括数据科学核心单元的12个学分和数据科学专业选修单元12学分",
+        "<p>悉尼大学数据科学硕士项目适合那些热衷从数据中挖掘有价值的信息并借此推动商业决策制定和研究成果的人士",
+        "悉尼大学数据科学硕士项目旨在培养学生的分析能力和专业技能，引导学生利用数据科学在专业领域做出战略性决策",
+        "同时，悉尼大学数据科学硕士项目具有很强的灵活性，学生可以根据专业侧重和个人兴趣制定个性化的学习方案"
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 83.37
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:13:33.689Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42859",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    },
+    {
+      "id": "case_5",
+      "title": "悉尼大学计算机科学硕士研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42858",
+      "university": "悉尼大学",
+      "major": "计算机科学硕士",
+      "studentBackground": "悉尼大学计算机科学硕士研究生offer一枚\n\n\n\n      南京信息工程大学 数据科学与大数据技术（中外合作办学） 其他，GPA83.37，雅思6.5",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "L同学",
+      "basicBackground": "应届生，GPA80.70",
+      "gpa": 80.7,
+      "mainExperiences": [
+        "1. 某网络科技（上海）有限公司数据分析实习生",
+        "2. 某商贸（上海）有限公司Financial analysis助理",
+        "悉尼大学计算机科学硕士研究生offer一枚",
+        "6. 云计算环境下的高容量密文域图像可逆信息隐藏研究",
+        "7. 论文《An Investigation of Multifactor Single-Objective Optimization Based on Simulated Annealing Algorithm》",
+        "<p>悉尼大学计算机科学硕士项目旨在培养学生在支撑社会不断发展的领域获得专业知识、技能和经验",
+        "<p>通过专业技能和经验提供基础知识，悉尼大学计算机科学硕士项目适合那些希望成为计算机科学家或进入IT行业的人",
+        "悉尼大学计算机科学硕士项目旨在培养学生在支撑社会不断发展的领域获得专业知识、技能和经验",
+        "通过专业技能和经验提供基础知识，悉尼大学计算机科学硕士项目适合那些希望成为计算机科学家或进入IT行业的人",
+        "悉尼大学计算机科学硕士研究生offer一枚"
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 80.7
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:13:40.903Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42858",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    },
+    {
+      "id": "case_6",
+      "title": "悉尼大学电气工程工学硕士研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42857",
+      "university": "悉尼大学",
+      "major": "电气工程工学硕士",
+      "studentBackground": "悉尼大学电气工程工学硕士研究生offer一枚\n\n\n\n      上海大学 电子信息科学与技术 其他，GPA3.41，雅思6",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "Z同学",
+      "basicBackground": "已毕业，GPA79.00",
+      "gpa": 79,
+      "mainExperiences": [
+        "2. 上海某某信息技术有限公司研发部硬件测试实习生",
+        "3. 泰衡某某技有限公司研发部版图设计实习生",
+        "<p>悉尼大学电气工程工学硕士项目适合工程学专业本科毕业的工程师，他们希望任职于管理类职位或专门研究、提高工程学技能",
+        "悉尼大学电气工程工学硕士项目适合工程学专业本科毕业的工程师，他们希望任职于管理类职位或专门研究、提高工程学技能",
+        "悉尼大学电气工程工学硕士研究生offer一枚",
+        "- 具有相关的悉尼大学工学研究生文凭或研究生证书，平均学分达到65%",
+        "<p>悉尼大学电气工程工学硕士项目适合工程学专业本科毕业的工程师，他们希望任职于管理类职位或专门研究、提高工程学技能",
+        "毕业生也有机会继续攻读工程学研究和创新领域",
+        "悉尼大学电气工程工学硕士项目适合工程学专业本科毕业的工程师，他们希望任职于管理类职位或专门研究、提高工程学技能",
+        "毕业生也有机会继续攻读工程学研究和创新领域"
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 79
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:13:49.604Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42857",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    },
+    {
+      "id": "case_7",
+      "title": "悉尼大学商学硕士研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42865",
+      "university": "悉尼大学",
+      "major": "商学硕士",
+      "studentBackground": "悉尼大学商学硕士研究生offer一枚\n\n\n\n      南京农业大学 国际经济与贸易 已毕业，GPA3.66，雅思6.5",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "H同学",
+      "basicBackground": "已毕业，GPA3.66",
+      "gpa": 3.66,
+      "mainExperiences": [
+        "2. 某塑料机械有限公司市场部实习生",
+        "3. 某保险公司南京分公司业务部市场运营助理",
+        "悉尼大学商学硕士研究生offer一枚",
+        "5. 大学生创新创业训练项目：消费者对营养声称食品的支付意愿研究———以“零糖”巧克力为例",
+        "6. 实践项目：家庭农场在农业数字化方面的探究",
+        "- 具有悉尼大学颁发的商学研究生文凭或研究生证书，平均学分达到65%",
+        "<p>悉尼大学商学硕士项目提供极好的选择和灵活性，让学生能够获得所需的知识和技能，以便在广泛的专业领域推动个人职业发展",
+        "同时，悉尼大学商学硕士项目还能够促进学生对核心商业理念和实践的应用理解",
+        "无论学生的专业背景是商业领域还是其他领域——例如艺术、工程或科学——悉尼大学商学硕士项目都是一个非常理想的学位",
+        "</p><p>悉尼大学商学硕士项目是一个为期两年的全日制学习项目（或四年非全日制），旨在让具有任何领域公认学士学位的毕业生在符合商业学院的接受标准的基础上，都拥有申请了解商业概念和实践的机会，包括深入了解多达三个最佳商业实践领域的知识"
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 3.66
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:13:57.545Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42865",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    },
+    {
+      "id": "case_8",
+      "title": "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42834",
+      "university": "南洋理工大学",
+      "major": "管理经济学理学硕士（中文授课）",
+      "studentBackground": "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚\n\n\n\n      厦门大学 国际经济与贸易 应届生，GPA3.1，雅思7.5",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "W同学",
+      "basicBackground": "应届生，GPA3.1",
+      "gpa": 3.1,
+      "mainExperiences": [
+        "1. 某银行 信贷部实习生",
+        "2. 某国企 内勤实习生",
+        "3. 某证券研究所 行研实习生",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "3. 某证券研究所 行研实习生",
+        "擅长挖掘学生在科研、实践项目中的潜力和亮点，并与申请项目的特点做匹配，帮助学生充分体现个人优势和对所申专业的深入理解，斩获港三新二、G5等热门offer",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚"
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 3.1
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:14:05.528Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42834",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    },
+    {
+      "id": "case_9",
+      "title": "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42833",
+      "university": "南洋理工大学",
+      "major": "管理经济学理学硕士（中文授课）",
+      "studentBackground": "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚\n\n\n\n      大连理工大学 人力资源管理 已毕业，GPA2.56",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "H同学",
+      "basicBackground": "已毕业，GPA2.56",
+      "gpa": 2.56,
+      "mainExperiences": [
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "const title = \"南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚\""
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 2.56
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:14:13.932Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42833",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    },
+    {
+      "id": "case_10",
+      "title": "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+      "detailUrl": "https://m.compassedu.hk/newst/42832",
+      "university": "南洋理工大学",
+      "major": "管理经济学理学硕士（中文授课）",
+      "studentBackground": "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚\n\n\n\n      河海大学 国际经济与贸易 一年工作经验，GPA4.38，雅思6",
+      "admissionResult": "offer",
+      "admissionYear": "",
+      "studentName": "W同学",
+      "basicBackground": "应届生，GPA3.1",
+      "gpa": 3.1,
+      "mainExperiences": [
+        "3. 农村商业银行股份有限公司营业部实习生",
+        "4. 江苏舜天国际集团商务中心商务助理",
+        "8. 中信证券股份有限公司市场拓展部客户经理",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "1. 毕业论文《中国面临的数字服务贸易壁垒及应对策略研究》",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚",
+        "const title = \"南洋理工大学管理经济学理学硕士（中文授课）研究生offer一枚\""
+      ],
+      "studentInfo": {
+        "university": "未知院校",
+        "major": "未知专业",
+        "degree": "已毕业",
+        "gpa": 3.1
+      },
+      "testScores": {},
+      "experiences": {},
+      "applicationDetails": {},
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": "2025-08-03T13:14:22.140Z",
+        "sourceUrl": "https://m.compassedu.hk/newst/42832",
+        "extractionMethod": "batch_scraper_v1",
+        "dataQualityScore": 0.7
+      }
+    }
+  ],
+  "failedUrls": []
+}

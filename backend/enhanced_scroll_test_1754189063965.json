@@ -1,0 +1,967 @@
+{
+  "timestamp": "2025-08-03T02:44:23.965Z",
+  "totalMajors": 20,
+  "duration": 1092432,
+  "majors": [
+    {
+      "id": "65569",
+      "title": "麻省理工学院金融硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/65569",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认",
+        "category": "入学时间\n          \n            \n                            秋季",
+        "admissionTime": "项目时长\n          \n            \n                            12或18个月",
+        "duration": "项目学费\n          \n            \n                            80718美元/年",
+        "tuition": "项目规模\n          \n            \n                            132人",
+        "programSize": 3,
+        "averageGPA": 3.9,
+        "internationalStudents": "男女比例\n          \n            \n                            56:44",
+        "genderRatio": "就业比例\n          \n            \n                            99%",
+        "employmentRate": "平均起薪\n          \n            \n                            95000美元",
+        "averageSalary": "平均\n          \n            \n                            95000美元"
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "语言要求\n      \n      \n                \n          类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          Optional          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          Optional          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2025-01-03\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "MFin项目有四个Concentration",
+          "对应不同的选修课程",
+          "可根据个人兴趣选择其中之一。"
+        ],
+        "practicalComponents": [],
+        "description": "录取方面：size大（每年在130左右浮动，24fall最新是127），国际生比例高（89%），陆本友好，数理或商科背景都可，录取学生的平均三维是GPA3.83，GRE Median Q 169，V 151-170。如果三维符合的话，拿到面试还是比较容易的。面试分面试+quant笔试，笔试上官网给出了sample test和self-study的资源，海外面试也有coding test。申请严格按照轮次，一轮1月截止，2月份发面试，然后3月固定日期电话通知结果。"
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            金融            \n                      \n        \n                \n          项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            12或18个月            \n                      \n        \n                \n          项目学费\n          \n            \n                            80718美元/年            \n                      \n        \n                \n          项目规模\n          \n            \n                            132人            \n                      \n        \n                \n          平均成绩\n          \n            \n                            3.82            \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          国际学生\n          \n            \n                            92%            \n                      \n        \n                \n          男女比例\n          \n            \n                            56:44            \n                      \n        \n                \n          就业比例\n          \n            \n                            99%            \n                      \n        \n                \n          平均起薪\n          \n            \n                            95000美元",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:26:55.282Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/65569",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 25807,
+        "pageHtmlLength": 47107
+      }
+    },
+    {
+      "id": "72540",
+      "title": "麻省理工学院计算科学与工程硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/72540",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认",
+        "category": "入学时间\n          \n            \n                            秋季",
+        "admissionTime": "项目时长\n          \n            \n                            两年",
+        "duration": "项目学费\n          \n            \n                            28,795美元/学期",
+        "tuition": "项目\n          \n            \n                            28,795美元/学期",
+        "averageGPA": 600,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "语言要求\n      \n      \n                \n          类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2023-12-15\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            计算机            \n                      \n        \n                \n          项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            两年            \n                      \n        \n                \n          项目学费\n          \n            \n                            28,795美元/学期",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:27:07.342Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/72540",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 20326,
+        "pageHtmlLength": 34958
+      }
+    },
+    {
+      "id": "65504",
+      "title": "麻省理工学院商业分析硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/65504",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认",
+        "category": "入学时间\n          \n            \n                            秋季",
+        "admissionTime": "项目时长\n          \n            \n                            12个月",
+        "duration": "项目学费\n          \n            \n                            82368美元",
+        "tuition": "项目规模\n          \n            \n                            60人",
+        "programSize": 3,
+        "averageGPA": 3.86,
+        "internationalStudents": "男女比例\n          \n            \n                            63:37",
+        "genderRatio": "就业比例\n          \n            \n                            100%",
+        "employmentRate": "录取方面：优秀的数学课程（微积分、概率论、统计学）成绩毫无疑问是必备，此外，建议申请者有optimization方面的知识。CS部分，MIT偏好R语言，建议申请者能熟练掌握应用R语言进行数据分析。同时，建议能有SQL等数据库方面的技能。为了提高竞争力，建议申请者多修一些机器学习、数据挖掘、非线性最优化、随机模型、算法设计、科学计算等相关高阶课程。网课平台推荐 Edx，Edx是由Harvard和MIT联合创办的，在美国东部学校中认可度比较高。参加过 Kaggle 或者阿里天池等数据大赛的申请者也会有加分。相比MFin项目，BA项目对绝大多数陆本同学是高不可攀的项目。陆本每年录取个位数，如有海外交换经历可再加分。作为顶尖项目，对文书Essay要求也很高，招生官希望看到申请者对BA有深入的理解，具备修读这个项目的学术能力，以及拥有清晰的职业规划。",
+        "averageSalary": "留美比例\n          \n            \n                            100%"
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2025-01-03\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认"
+        ],
+        "practicalComponents": [],
+        "description": "就业方面：录取的高门槛，硬核的课程设置以及强大的career service无疑成为MIT MBAn 100%就业率的保障。"
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            商业分析            \n                      \n        \n                \n          项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            12个月            \n                      \n        \n                \n          项目学费\n          \n            \n                            82368美元            \n                      \n        \n                \n          项目规模\n          \n            \n                            60人            \n                      \n        \n                \n          平均成绩\n          \n            \n                            3.9            \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          平均G\n          \n            \n                            Q168             \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          国际学生\n          \n            \n                            70%            \n                      \n        \n                \n          男女比例\n          \n            \n                            63:37            \n                      \n        \n                \n          就业比例\n          \n            \n                            100%            \n                      \n        \n                \n          平均起薪\n          \n            \n                            110000美元            \n                      \n        \n                \n          留美比例\n          \n            \n                            100%",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:28:33.665Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/65504",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 24753,
+        "pageHtmlLength": 43917
+      }
+    },
+    {
+      "id": "71808",
+      "title": "麻省理工学院机械工程理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71808",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            秋季",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            72units",
+        "duration": "项目学费\n          \n            \n                            55510美元/年",
+        "tuition": "项目\n          \n            \n                            55510美元/年",
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2022-12-15\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            秋季"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            机械工程            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            72units            \n                      \n        \n                \n          项目学费\n          \n            \n                            55510美元/年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:29:59.983Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/71808",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 20424,
+        "pageHtmlLength": 35211
+      }
+    },
+    {
+      "id": "73510",
+      "title": "麻省理工学院制造工程硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/73510",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认",
+        "category": "入学时间\n          \n            \n                            秋季",
+        "admissionTime": "项目时长\n          \n            \n                            12个月",
+        "duration": "项目学费\n          \n            \n                            44,720美元",
+        "tuition": "项目\n          \n            \n                            44,720美元",
+        "averageGPA": 600,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "语言要求\n      \n      \n                \n          类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2022-12-15\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            机械工程            \n                      \n        \n                \n          项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            12个月            \n                      \n        \n                \n          项目学费\n          \n            \n                            44,720美元",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:30:12.086Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/73510",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 20235,
+        "pageHtmlLength": 34867
+      }
+    },
+    {
+      "id": "71870",
+      "title": "麻省理工学院材料科学与工程理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71870",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            秋季",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            1年",
+        "duration": "项目学费\n          \n            \n                            55510美元/年",
+        "tuition": "项目\n          \n            \n                            55510美元/年",
+        "averageGPA": 600,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2022-12-01\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            秋季"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            材料            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            1年            \n                      \n        \n                \n          项目学费\n          \n            \n                            55510美元/年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:30:24.222Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/71870",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 19898,
+        "pageHtmlLength": 34078
+      }
+    },
+    {
+      "id": "71771",
+      "title": "麻省理工学院化学工程实践理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71771",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            秋季",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            1年",
+        "duration": "项目学费\n          \n            \n                            55510美元/年",
+        "tuition": "项目\n          \n            \n                            55510美元/年",
+        "averageGPA": 600,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2022-12-15\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            秋季"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            化工            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            1年            \n                      \n        \n                \n          项目学费\n          \n            \n                            55510美元/年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:30:36.287Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/71771",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 19856,
+        "pageHtmlLength": 34036
+      }
+    },
+    {
+      "id": "71967",
+      "title": "麻省理工学院土木与环境工程工学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71967",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            秋季",
+        "category": "s (DSES)",
+        "admissionTime": "项目时长\n          \n            \n                            90学分",
+        "duration": "项目学费\n          \n            \n                            55510美元/学年",
+        "tuition": "项目\n          \n            \n                            55510美元/学年",
+        "averageGPA": 600,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2022-12-01\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "MEng in CEE项目有三个Track",
+          "对应不同的选修课程",
+          "可根据个人兴趣选择其中之一。"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            土木工程            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            90学分            \n                      \n        \n                \n          项目学费\n          \n            \n                            55510美元/学年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:30:48.371Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/71967",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 21251,
+        "pageHtmlLength": 36846
+      }
+    },
+    {
+      "id": "71968",
+      "title": "麻省理工学院土木与环境工程理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71968",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            秋季",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            66学分",
+        "duration": "项目学费\n          \n            \n                            55510美元/学年",
+        "tuition": "项目\n          \n            \n                            55510美元/学年",
+        "averageGPA": 600,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2022-12-01\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            秋季"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            土木工程            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            66学分            \n                      \n        \n                \n          项目学费\n          \n            \n                            55510美元/学年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:32:14.586Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/71968",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 20453,
+        "pageHtmlLength": 35240
+      }
+    },
+    {
+      "id": "72539",
+      "title": "麻省理工学院房地产开发硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/72539",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            秋季",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            一年",
+        "duration": "项目学费\n          \n            \n                            57,590美元",
+        "tuition": "项目规模\n          \n            \n                            30-35人",
+        "programSize": 30,
+        "averageGPA": 600,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "语言要求\n      \n      \n                \n          类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2023/1/15\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            秋季"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            房地产            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            一年            \n                      \n        \n                \n          项目学费\n          \n            \n                            57,590美元            \n                      \n        \n                \n          项目规模\n          \n            \n                            30-35人",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:32:26.688Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/72539",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 20303,
+        "pageHtmlLength": 34701
+      }
+    },
+    {
+      "id": "75196",
+      "title": "麻省理工学院工商管理硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/75196",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认",
+        "category": "入学时间\n          \n            \n                            秋季",
+        "admissionTime": "项目时长\n          \n            \n                            2年",
+        "duration": "项目学费\n          \n            \n                            84200美元/年",
+        "tuition": "平均成绩\n          \n            \n                            3.61            \n                        \n            \n            \n              \n              \n              确认",
+        "averageGPA": 600,
+        "internationalStudents": "男女比例\n          \n            \n                            54%:46%",
+        "genderRatio": "54%:46%",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "",
+        "applicationDeadlines": "*国际生截止日期",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            工商管理            \n                      \n        \n                \n          项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            2年            \n                      \n        \n                \n          项目学费\n          \n            \n                            84200美元/年            \n                      \n        \n                \n          平均成绩\n          \n            \n                            3.61            \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          国际学生\n          \n            \n                            40%            \n                      \n        \n                \n          男女比例\n          \n            \n                            54%:46%",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:32:38.766Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/75196",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 20808,
+        "pageHtmlLength": 36162
+      }
+    },
+    {
+      "id": "72113",
+      "title": "麻省理工学院运筹学理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/72113",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            秋季",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            2年",
+        "duration": "项目学费\n          \n            \n                            27755美元/学期",
+        "tuition": "项目规模\n          \n            \n                            8-12人人",
+        "programSize": 8,
+        "averageGPA": 600,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2024-12-15\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            秋季"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            数学            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            2年            \n                      \n        \n                \n          项目学费\n          \n            \n                            27755美元/学期            \n                      \n        \n                \n          项目规模\n          \n            \n                            8-12人人",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:34:04.972Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/72113",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 20530,
+        "pageHtmlLength": 35423
+      }
+    },
+    {
+      "id": "73511",
+      "title": "麻省理工学院科技政策硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/73511",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "direction": "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认",
+        "category": "入学时间\n          \n            \n                            秋季",
+        "admissionTime": "项目时长\n          \n            \n                            2年",
+        "duration": "项目学费\n          \n            \n                            115,180美元",
+        "tuition": "项目\n          \n            \n                            115,180美元",
+        "averageGPA": 600,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "语言要求\n      \n      \n                \n          类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /",
+        "applicationDeadlines": "申请时间\n      \n            \n        \n          开放时间\n          \n        \n        \n          -\n                      \n              2024-12-15\n              Round 1",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认"
+        ],
+        "practicalComponents": []
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            其他工科            \n                      \n        \n                \n          项目类别\n          \n            \n                            STEM            \n                        \n            \n            \n              \n              \n              确认\n            \n                      \n        \n                \n          入学时间\n          \n            \n                            秋季            \n                      \n        \n                \n          项目时长\n          \n            \n                            2年            \n                      \n        \n                \n          项目学费\n          \n            \n                            115,180美元",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:34:17.072Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/73511",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 20304,
+        "pageHtmlLength": 34936
+      }
+    },
+    {
+      "id": "62381",
+      "title": "帝国理工学院金融科技理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/62381",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            9月",
+        "category": "atic Trading Strategies",
+        "admissionTime": "项目时长\n          \n            \n                            1年",
+        "duration": "项目学费\n          \n            \n                            47500英镑/年",
+        "tuition": "项目\n          \n            \n                            47500英镑/年",
+        "averageGPA": 2,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "申请要求\n      \n      具有一等或2:1学位，需要高度定量学科背景，例如工程、计算机科学、数学、经济学、金融或科学\n申请者应该精通概率、微积分、矩阵代数和实分析\n使用C++、SQL、Java、R或Python等语言的良好编程技能将有助于申请\n不要求GMAT，但均衡的GMAT成绩将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666）\n具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE\n需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+        "applicationDeadlines": "2024-08-23\n                                      \n                                        \n                        2024-09-26\n                        Round 1\n                      \n                                                            \n                        2025-01-09\n                        Round 2\n                      \n                                                            \n                        2025-03-13\n                        Round 3\n                      \n                                                            \n                        2025-05-01\n                        Round 4",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            9月"
+        ],
+        "practicalComponents": [],
+        "description": "会计入门\n                Accounting Primer\n              \n                            \n                金融职业入门\n                Finance Careers Primer\n              \n                            \n                数据库入门\n                Databases Primer\n              \n                            \n                金融道德与专业标准\n                Ethics and Professional Standards in Finance\n              \n                            \n                金融导论\n                Introduction to Finance\n              \n                            \n                会计和公司金融\n                Accounting and Corporate Finance\n              \n                            \n                投资与投资组合管理\n                Investments and Portfolio Management\n              \n                            \n                R / Python中的金融计量经济学\n                Financial Econometrics in R/Python\n              \n                            \n                经验金融新方向\n                New Directions in Empirical Finance\n              \n                            \n                资产分配和系统交易策略\n                Asset Allocation and Systematic Trading Strategies\n              \n                            \n                金融大数据1\n                Big Data in Finance I\n              \n                            \n                金融大数据2\n                Big Data in Finance II\n              \n                            \n                应用项目或研究报告\n                Applied Project or Research Report"
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            金工金数            \n          \n        \n                        \n          入学时间\n          \n            \n                            9月            \n          \n        \n                        \n          项目时长\n          \n            \n                            1年            \n          \n        \n                        \n          项目学费\n          \n            \n                            47500英镑/年",
+        "careerProspects": "招生特点：量化背景薄弱的同学来说，申请有编程经验是非常加分的，如能够使用C++，SQL，Java，R or Python等语言，并且可以递交G是对申请比较加分的。IC商学院非常看重学生的想法和沟通表达能力，所以ps方面需要好好准备。帝国理工商学院在招生工作中始终坚持“少而精”的基本原则，喜欢在国内top院校当中选拔人才，同时喜欢高绩点，通常需要3.8以上。",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:35:43.508Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/62381",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 26869,
+        "pageHtmlLength": 49717
+      }
+    },
+    {
+      "id": "50104",
+      "title": "帝国理工学院数学与金融理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50104",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            9月",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            1年",
+        "duration": "项目学费\n          \n            \n                            43400英镑/年",
+        "tuition": "项目\n          \n            \n                            43400英镑/年",
+        "averageGPA": 2,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "申请要求\n      \n      具有2:1学位，需要数学、应用数学、统计学或物理学背景，申请者可能需要接受面试",
+        "applicationDeadlines": "2024-09-27\n                                      \n                                        \n                        2025-01-16\n                        Round 1\n                      \n                                                            \n                        2025-03-27\n                        Round 2\n                      \n                                                            \n                        2025-05-15\n                        Round 3",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            9月"
+        ],
+        "practicalComponents": [],
+        "description": "C++计算\n                Computing in C++\n              \n                            \n                期权定价基础\n                Fundamentals of Option Pricing\n              \n                            \n                定量风险管理\n                Quantitative Risk Management\n              \n                            \n                金融模拟方法\n                Simulation Methods for Finance\n              \n                            \n                金融统计方法\n                Statistical Methods in Finance\n              \n                            \n                随机过程\n                Stochastic Processes\n              \n                            \n                金融学微积分\n                Malliavin Calculus in Finance \n              \n                            \n                衍生品定价专题\n                Topics in Derivatives Pricing \n              \n                            \n                凸优化理论\n                Convex Optimisation \n              \n                            \n                投资组合管理\n                Portfolio Management \n              \n                            \n                算法交易与机器学习\n                Algorithmic Trading and Machine Learning \n              \n                            \n                数据分析和机器学习\n                Data Analysis and Machine Learning \n              \n                            \n                深度学习\n                Deep learning"
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            金工金数            \n          \n        \n                        \n          入学时间\n          \n            \n                            9月            \n          \n        \n                        \n          项目时长\n          \n            \n                            1年            \n          \n        \n                        \n          项目学费\n          \n            \n                            43400英镑/年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:37:09.907Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/50104",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 26044,
+        "pageHtmlLength": 48403
+      }
+    },
+    {
+      "id": "50124",
+      "title": "帝国理工学院风险管理与金融工程理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50124",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            9月",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            1年",
+        "duration": "项目学费\n          \n            \n                            47500英镑/年",
+        "tuition": "项目\n          \n            \n                            47500英镑/年",
+        "averageGPA": 2,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "申请要求\n      \n      具有一等或2:1学位，需要高度定量学科背景，例如数学、工程、经济或科学\n申请者应该精通概率、微积分、矩阵代数和实分析\n不要求GMAT，但均衡的GMAT成绩将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666）\n具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE\n需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+        "applicationDeadlines": "2024-08-23\n                                      \n                                        \n                        2024-09-26\n                        Round 1\n                      \n                                                            \n                        2025-01-09\n                        Round 2\n                      \n                                                            \n                        2025-03-13\n                        Round 3\n                      \n                                                            \n                        2025-05-01\n                        Round 4",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            9月"
+        ],
+        "practicalComponents": [],
+        "description": "会计入门\n                Accounting Primer\n              \n                            \n                R语言金融应用\n                Applications of R for Finance\n              \n                            \n                Python数据结构和算法\n                Data Structures and Algorithms using Python\n              \n                            \n                经验金融：方法与应用\n                Empirical Finance: Methods and Applications\n              \n                            \n                金融道德与专业标准\n                Ethics and Professional Standards in Finance\n              \n                            \n                金融工程\n                Financial Engineering\n              \n                            \n                金融建模\n                Financial Modelling\n              \n                            \n                财务统计\n                Financial Statistics\n              \n                            \n                金融职业入门\n                Finance Careers Primer\n              \n                            \n                投资与投资组合管理\n                Investments and Portfolio Management\n              \n                            \n                市场与证券\n                Markets and Securities\n              \n                            \n                风险管理和评估\n                Risk Management and Valuation\n              \n                            \n                金融随机微积分\n                Stochastic Calculus for Finance\n              \n                            \n                金融业\n                The Finance Industry\n              \n                            \n                Visual Basic应用程序\n                VBA"
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            金工金数            \n          \n        \n                        \n          入学时间\n          \n            \n                            9月            \n          \n        \n                        \n          项目时长\n          \n            \n                            1年            \n          \n        \n                        \n          项目学费\n          \n            \n                            47500英镑/年",
+        "careerProspects": "招生特点：偏向有量化背景的学生，并且对编程和计算机语言有一定掌握。网申当中的量化课程填写也能体现你的量化能力，同时也会有相关的职业规划板块的填写，个人陈述也是很能够表达你的想法的，从而看出是否适合申请RMFE，申请需要申请人有一等或二等荣誉学士学位，并且是量化相关专业，如Mathematics；Engineering；Science；Economics。",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:38:36.410Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/50124",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 27900,
+        "pageHtmlLength": 52239
+      }
+    },
+    {
+      "id": "50116",
+      "title": "帝国理工学院气候变化、管理与金融理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50116",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            9月",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            1年",
+        "duration": "项目学费\n          \n            \n                            42500英镑/年",
+        "tuition": "项目\n          \n            \n                            42500英镑/年",
+        "averageGPA": 2,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "申请要求\n      \n      具有一等或2:1学位，需要定量学科背景，例如金融、会计、经济、数学、工程、科学、商业\n定量经验通常应该包括高级微积分、概率、统计和线性代数等主题\n工作经验不是必需的，但学校也希望看到申请者在学术和专业环境中参与了与气候和环境相关的项目和活动\n不要求GMAT，但均衡的GMAT成绩（百分位排名达到90%或更高水平，定量推理部分成绩成绩良好）将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666）\n具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE\n需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+        "applicationDeadlines": "2024-08-23\n                                      \n                                        \n                        2024-09-26\n                        Round 1\n                      \n                                                            \n                        2025-01-09\n                        Round 2\n                      \n                                                            \n                        2025-03-13\n                        Round 3\n                      \n                                                            \n                        2025-05-01\n                        Round 4",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            9月"
+        ],
+        "practicalComponents": [],
+        "description": "商业经济、气候变化和环境\n                Business Economics, Climate Change and the Environment\n              \n                            \n                变化管理和领导力\n                Change Management and Leadership\n              \n                            \n                清洁技术创新和投资\n                Clean Tech Innovation and Investment\n              \n                            \n                气候变化和治理\n                Climate Change and Governance\n              \n                            \n                气候变化、管理和金融报告\n                Climate Change, Management and Finance Report\n              \n                            \n                气候金融\n                Climate Finance\n              \n                            \n                咨询项目\n                Consulting Project\n              \n                            \n                企业融资与碳融资\n                Corporate Finance and Carbon Finance\n              \n                            \n                能源业务与战略\n                Energy Business and Strategy\n              \n                            \n                财务和碳核算与报告\n                Financial and Carbon Accounting and Reporting\n              \n                            \n                气候变化影响和应对\n                Impacts and Adaptation to Climate Change\n              \n                            \n                营销与可持续发展\n                Marketing and Sustainability\n              \n                            \n                缓解气候变化\n                Mitigating Climate Change\n              \n                            \n                定量方法\n                Quantitative Methods\n              \n                            \n                风险管理和气候变化\n                Risk Management and Climate Change"
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            金融            \n          \n        \n                        \n          入学时间\n          \n            \n                            9月            \n          \n        \n                        \n          项目时长\n          \n            \n                            1年            \n          \n        \n                        \n          项目学费\n          \n            \n                            42500英镑/年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:40:02.822Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/50116",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 27534,
+        "pageHtmlLength": 51645
+      }
+    },
+    {
+      "id": "50118",
+      "title": "帝国理工学院金融学理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50118",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            9月",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            1年",
+        "duration": "项目学费\n          \n            \n                            47500英镑/年",
+        "tuition": "项目\n          \n            \n                            47500英镑/年",
+        "averageGPA": 2,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "申请要求\n      \n      具有一等或2:1学位，需要高度定量学科背景，例如数学、工程、经济、金融或科学 \n申请者应该精通概率、微积分、矩阵代数和实分析\n不要求GMAT，但均衡的GMAT成绩将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666）\n具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE\n需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+        "applicationDeadlines": "2024-08-23\n                                      \n                                        \n                        2024-09-26\n                        Round 1\n                      \n                                                            \n                        2025-01-09\n                        Round 2\n                      \n                                                            \n                        2025-03-13\n                        Round 3\n                      \n                                                            \n                        2025-05-01\n                        Round 4",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            9月"
+        ],
+        "practicalComponents": [],
+        "description": "会计入门\n                Accounting Primer\n              \n                            \n                R语言金融应用\n                Applications of R for Finance\n              \n                            \n                商业评估\n                Business Valuation\n              \n                            \n                公司金融\n                Corporate Finance\n              \n                            \n                衍生品\n                Derivatives\n              \n                            \n                金融道德与专业标准\n                Ethics and Professional Standards in Finance\n              \n                            \n                财务职业入门\n                Finance Careers Primer\n              \n                            \n                金融计量经济学\n                Financial Econometrics\n              \n                            \n                金融建模\n                Financial Modelling\n              \n                            \n                国际体验之旅\n                International Experience Trip\n              \n                            \n                投资与投资组合管理\n                Investments and Portfolio Management\n              \n                            \n                宏观金融\n                Macro Finance\n              \n                            \n                市场与证券\n                Markets and Securities\n              \n                            \n                金融数学\n                Mathematics for Finance\n              \n                            \n                金融业\n                The Finance Industry"
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            金融            \n          \n        \n                        \n          入学时间\n          \n            \n                            9月            \n          \n        \n                        \n          项目时长\n          \n            \n                            1年            \n          \n        \n                        \n          项目学费\n          \n            \n                            47500英镑/年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:41:29.181Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/50118",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 26353,
+        "pageHtmlLength": 49102
+      }
+    },
+    {
+      "id": "50119",
+      "title": "帝国理工学院金融与会计理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50119",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            9月",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            1年",
+        "duration": "项目学费\n          \n            \n                            47500英镑/年",
+        "tuition": "项目\n          \n            \n                            47500英镑/年",
+        "averageGPA": 2,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "展开全部",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "申请要求\n      \n      具有一等或2:1学位，需要定量学科背景，例如金融、会计、经济、数学、工程、科学或商业\n申请者应该精通概率、微积分、矩阵代数和实分析\n不要求GMAT，但均衡的GMAT成绩将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666）\n具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE\n需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+        "applicationDeadlines": "2024-08-23\n                                      \n                                        \n                        2024-09-26\n                        Round 1\n                      \n                                                            \n                        2025-01-09\n                        Round 2\n                      \n                                                            \n                        2025-03-13\n                        Round 3\n                      \n                                                            \n                        2025-05-01\n                        Round 4",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            9月"
+        ],
+        "practicalComponents": [],
+        "description": "会计与估价\n                Accounting and Valuation\n              \n                            \n                会计入门\n                Accounting Primer\n              \n                            \n                高级公司金融\n                Advanced Corporate Finance\n              \n                            \n                R语言金融应用\n                Application of R for Finance\n              \n                            \n                应用计量经济学\n                Applied Econometrics\n              \n                            \n                应用项目\n                Applied Project\n              \n                            \n                公司金融\n                Corporate Finance\n              \n                            \n                公司金融管理和战略\n                Corporate Financial Management & Strategy\n              \n                            \n                金融道德与专业标准\n                Ethics and Professional Standards in Finance\n              \n                            \n                金融职业入门\n                Finance Careers Primer\n              \n                            \n                金融会计\n                Financial Accounting\n              \n                            \n                金融建模\n                Financial Modelling\n              \n                            \n                衍生工具基础\n                Fundamentals of Derivatives\n              \n                            \n                投资与投资组合管理\n                Investments and Portfolio Management\n              \n                            \n                管理会计\n                Management Accounting"
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            金融            \n          \n        \n                        \n          入学时间\n          \n            \n                            9月            \n          \n        \n                        \n          项目时长\n          \n            \n                            1年            \n          \n        \n                        \n          项目学费\n          \n            \n                            47500英镑/年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:42:55.488Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/50119",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 27277,
+        "pageHtmlLength": 50989
+      }
+    },
+    {
+      "id": "50122",
+      "title": "帝国理工学院投资与财富管理理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50122",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "direction": "入学时间\n          \n            \n                            9月",
+        "category": "",
+        "admissionTime": "项目时长\n          \n            \n                            1年",
+        "duration": "项目学费\n          \n            \n                            47500英镑/年",
+        "tuition": "项目\n          \n            \n                            47500英镑/年",
+        "averageGPA": 2,
+        "internationalStudents": "",
+        "genderRatio": "",
+        "employmentRate": "",
+        "averageSalary": ""
+      },
+      "applicationRequirements": {
+        "languageRequirements": [],
+        "academicRequirements": "申请要求\n      \n      具有认可大学颁发的一等或2:1学位，需要高度定量学科背景，例如会计、商业、经济、工程、金融、数学或科学\n申请者应该精通概率、微积分、矩阵代数和实分析\n不要求GMAT，但均衡的GMAT成绩将有助于申请，GMAT百分位排名至少需要达到55%，如果参加了GMAT Exam (10th Edition)成绩需要至少达到600（当前平均分为666）\n具备GRE成绩（定量部分159分+）也将有助于申请，强烈建议定量背景较弱的申请者提交GMAT或GRE\n需要有一个经过充分研究的职业规划，包含明确的短期和长期目标",
+        "applicationDeadlines": "2024-08-23\n                                      \n                                        \n                        2024-09-26\n                        Round 1\n                      \n                                                            \n                        2025-01-09\n                        Round 2\n                      \n                                                            \n                        2025-03-13\n                        Round 3\n                      \n                                                            \n                        2025-05-01\n                        Round 4",
+        "additionalRequirements": ""
+      },
+      "curriculum": {
+        "coreSubjects": [],
+        "electiveSubjects": [],
+        "specializations": [
+          "入学时间\n          \n            \n                            9月"
+        ],
+        "practicalComponents": [],
+        "description": "会计入门\n                Accounting Primer\n              \n                            \n                R语言金融应用\n                Applications of R for Finance\n              \n                            \n                资产分配和投资策略\n                Asset Allocation and Investment Strategies\n              \n                            \n                衍生品\n                Derivatives\n              \n                            \n                金融道德与专业标准\n                Ethics and Professional Standards in Finance\n              \n                            \n                金融计量经济学\n                Financial Econometrics\n              \n                            \n                金融建模\n                Financial Modelling\n              \n                            \n                金融职业入门\n                Finance Careers Primer\n              \n                            \n                项目评估导论\n                Introduction to Project Valuation\n              \n                            \n                投资与投资组合管理\n                Investments and Portfolio Management\n              \n                            \n                宏观经济学\n                Macro Economics\n              \n                            \n                市场与证券\n                Markets and Securities\n              \n                            \n                金融数学\n                Mathematics for Finance"
+      },
+      "additionalInfo": {
+        "programDescription": "专业方向\n          \n            \n                            金融            \n          \n        \n                        \n          入学时间\n          \n            \n                            9月            \n          \n        \n                        \n          项目时长\n          \n            \n                            1年            \n          \n        \n                        \n          项目学费\n          \n            \n                            47500英镑/年",
+        "careerProspects": "",
+        "applicationTips": ""
+      },
+      "metadata": {
+        "scrapedAt": "2025-08-03T02:44:21.848Z",
+        "sourceUrl": "https://m.compassedu.hk/majr/50122",
+        "extractionMethod": "enhanced_scraper_v2",
+        "pageTextLength": 26649,
+        "pageHtmlLength": 49164
+      }
+    }
+  ],
+  "universityStats": {
+    "麻省理工学院": 13,
+    "帝国理工学院": 7
+  }
+}

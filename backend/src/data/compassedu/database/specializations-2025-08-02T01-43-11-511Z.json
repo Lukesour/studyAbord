@@ -1,0 +1,79 @@
+[
+  {
+    "id": "815a11db-459b-4812-bfe5-e5880e23bc5d",
+    "major_id": "test_mit_finance_001",
+    "name": "金融工程",
+    "name_en": null,
+    "description": "金融工程专业方向",
+    "required_courses": null,
+    "career_prospects": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "213e297f-96ae-4137-abf2-0c959e4c3492",
+    "major_id": "test_mit_finance_001",
+    "name": "投资管理",
+    "name_en": null,
+    "description": "投资管理专业方向",
+    "required_courses": null,
+    "career_prospects": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "e1f8fe68-22de-46cf-a942-069e02054012",
+    "major_id": "test_mit_finance_001",
+    "name": "风险管理",
+    "name_en": null,
+    "description": "风险管理专业方向",
+    "required_courses": null,
+    "career_prospects": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "06f46d5f-d50d-476a-a093-e81c3cbc1f23",
+    "major_id": "test_stanford_cs_001",
+    "name": "人工智能",
+    "name_en": null,
+    "description": "人工智能专业方向",
+    "required_courses": null,
+    "career_prospects": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "f6cd9490-be16-458d-9bc7-bf19e39ca7fe",
+    "major_id": "test_stanford_cs_001",
+    "name": "机器学习",
+    "name_en": null,
+    "description": "机器学习专业方向",
+    "required_courses": null,
+    "career_prospects": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "4e84983b-4ff0-4aa1-84ff-ade7a487b05f",
+    "major_id": "test_stanford_cs_001",
+    "name": "计算机系统",
+    "name_en": null,
+    "description": "计算机系统专业方向",
+    "required_courses": null,
+    "career_prospects": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "a2c42403-4957-41b6-8d1c-28a8200043bb",
+    "major_id": "test_stanford_cs_001",
+    "name": "理论计算机科学",
+    "name_en": null,
+    "description": "理论计算机科学专业方向",
+    "required_courses": null,
+    "career_prospects": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "timestamp": "2025-08-01T13:43:10.014Z",
+  "summary": {
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
+    "successRate": "100.0"
+  },
+  "results": [
+    {
+      "testName": "数据结构 - 必需字段",
+      "passed": true,
+      "message": "所有必需字段都存在"
+    },
+    {
+      "testName": "数据结构 - CompassEdu字段",
+      "passed": true,
+      "message": "CompassEdu特有字段存在"
+    },
+    {
+      "testName": "数据结构 - 语言要求",
+      "passed": true,
+      "message": "语言要求结构正确"
+    },
+    {
+      "testName": "数据验证 - 金融硕士",
+      "passed": true,
+      "message": "数据验证通过"
+    },
+    {
+      "testName": "数据验证 - 计算机科学硕士",
+      "passed": true,
+      "message": "数据验证通过"
+    },
+    {
+      "testName": "数据集成 - 执行",
+      "passed": true,
+      "message": "集成成功"
+    },
+    {
+      "testName": "数据集成 - 数据量",
+      "passed": true,
+      "message": "集成后总数据量: 72"
+    },
+    {
+      "testName": "数据集成 - 新增专业",
+      "passed": true,
+      "message": "新增专业数: 0"
+    },
+    {
+      "testName": "语言要求 - 雅思总分",
+      "passed": true,
+      "message": "雅思总分: 6 (有效)"
+    },
+    {
+      "testName": "语言要求 - 雅思小分",
+      "passed": true,
+      "message": "雅思听力: 5.5 (有效)"
+    },
+    {
+      "testName": "语言要求 - 托福总分",
+      "passed": true,
+      "message": "托福总分: 80 (有效)"
+    },
+    {
+      "testName": "申请时间线 - 结构",
+      "passed": true,
+      "message": "时间线结构正确"
+    },
+    {
+      "testName": "申请时间线 - 轮次信息",
+      "passed": true,
+      "message": "轮次信息完整"
+    },
+    {
+      "testName": "申请时间线 - 日期格式",
+      "passed": true,
+      "message": "日期格式正确"
+    },
+    {
+      "testName": "课程设置 - 数量",
+      "passed": true,
+      "message": "课程数量: 12 (充足)"
+    },
+    {
+      "testName": "课程设置 - 格式",
+      "passed": true,
+      "message": "课程名称格式正确"
+    },
+    {
+      "testName": "课程设置 - 双语",
+      "passed": true,
+      "message": "包含中英文课程名"
+    }
+  ]
+}

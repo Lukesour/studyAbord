@@ -1,0 +1,14 @@
+{
+  "timestamp": "2025-08-03T12:09:36.698Z",
+  "duration": 119122,
+  "totalScraped": 0,
+  "failedCount": 0,
+  "config": {
+    "headless": false,
+    "delayBetweenRequests": 3000,
+    "enableResourceBlocking": false,
+    "maxScrollAttempts": 1000
+  },
+  "batchSize": 20,
+  "incrementalSave": true
+}

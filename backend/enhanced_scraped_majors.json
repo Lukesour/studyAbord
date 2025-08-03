@@ -1,0 +1,600 @@
+{
+  "timestamp": "2025-08-02T08:11:40.514Z",
+  "extractionMethod": "enhanced",
+  "totalScraped": 20,
+  "failedCount": 0,
+  "duration": 388474,
+  "extractionStats": {
+    "total": 20,
+    "university": 20,
+    "tuition": 20,
+    "duration": 4,
+    "admissionTime": 0,
+    "gpa": 0,
+    "languageReqs": 20,
+    "programDesc": 0,
+    "careerProspects": 0,
+    "curriculum": 1,
+    "applicationTips": 0
+  },
+  "majors": [
+    {
+      "id": "65569",
+      "title": "麻省理工学院金融硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/65569",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            80718美元/年",
+        "duration": "3.96r",
+        "category": "STEM",
+        "programSize": null
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          Optional          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          Optional          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/65569",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 25807,
+        "pageHtmlLength": 47107
+      }
+    },
+    {
+      "id": "72540",
+      "title": "麻省理工学院计算科学与工程硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/72540",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            28,795美元/学",
+        "duration": "3.96r",
+        "category": "STEM"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/72540",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 20326,
+        "pageHtmlLength": 34958
+      }
+    },
+    {
+      "id": "65504",
+      "title": "麻省理工学院商业分析硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/65504",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            82368美元",
+        "category": "STEM",
+        "programSize": null
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "description": "课程设置以及强大的career service无疑成为MIT MBAn 100%就业率的保障",
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/65504",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 24753,
+        "pageHtmlLength": 43917
+      }
+    },
+    {
+      "id": "71808",
+      "title": "麻省理工学院机械工程理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71808",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            55510美元/年",
+        "duration": "3.96r"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71808",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 20424,
+        "pageHtmlLength": 35211
+      }
+    },
+    {
+      "id": "73510",
+      "title": "麻省理工学院制造工程硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/73510",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            44,720美元",
+        "category": "STEM"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/73510",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 20235,
+        "pageHtmlLength": 34867
+      }
+    },
+    {
+      "id": "71870",
+      "title": "麻省理工学院材料科学与工程理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71870",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            55510美元/年"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71870",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 19898,
+        "pageHtmlLength": 34078
+      }
+    },
+    {
+      "id": "71771",
+      "title": "麻省理工学院化学工程实践理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71771",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            55510美元/年"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71771",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 19856,
+        "pageHtmlLength": 34036
+      }
+    },
+    {
+      "id": "71967",
+      "title": "麻省理工学院土木与环境工程工学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71967",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            55510美元/学年",
+        "category": "STEM"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71967",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 21251,
+        "pageHtmlLength": 36846
+      }
+    },
+    {
+      "id": "71968",
+      "title": "麻省理工学院土木与环境工程理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/71968",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            55510美元/学年"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/71968",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 20453,
+        "pageHtmlLength": 35240
+      }
+    },
+    {
+      "id": "72539",
+      "title": "麻省理工学院房地产开发硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/72539",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            57,590美元",
+        "duration": "3.96r",
+        "programSize": null
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/72539",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 20303,
+        "pageHtmlLength": 34701
+      }
+    },
+    {
+      "id": "75196",
+      "title": "麻省理工学院工商管理硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/75196",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            84200美元/年",
+        "category": "STEM"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          90          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/75196",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 20808,
+        "pageHtmlLength": 36162
+      }
+    },
+    {
+      "id": "72113",
+      "title": "麻省理工学院运筹学理学硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/72113",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            27755美元/学",
+        "programSize": null
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          是\n                      \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/72113",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 20530,
+        "pageHtmlLength": 35423
+      }
+    },
+    {
+      "id": "73511",
+      "title": "麻省理工学院科技政策硕士",
+      "university": "麻省理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/73511",
+      "ranking": {
+        "qs": 1
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            115,180美元",
+        "category": "STEM"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          是否接受\n          总分\n          小分要求\n        \n                \n          托福\n          \n                          是\n                      \n          \n                          100          \n          \n                          /\n                      \n        \n                \n          雅思\n          \n                          是\n                      \n          \n                          7.5          \n          \n                          /\n                      \n        \n                \n          GMAT\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /\n                      \n        \n                \n          GRE\n          \n                          否\n                        \n          \n                          /\n                      \n          \n                          /"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/73511",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 20304,
+        "pageHtmlLength": 34936
+      }
+    },
+    {
+      "id": "62381",
+      "title": "帝国理工学院金融科技理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/62381",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            47500英镑/年",
+        "category": "STEM"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/62381",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 26869,
+        "pageHtmlLength": 49717
+      }
+    },
+    {
+      "id": "50104",
+      "title": "帝国理工学院数学与金融理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50104",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            43400英镑/年"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50104",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 26044,
+        "pageHtmlLength": 48403
+      }
+    },
+    {
+      "id": "50124",
+      "title": "帝国理工学院风险管理与金融工程理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50124",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            47500英镑/年"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50124",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 27900,
+        "pageHtmlLength": 52239
+      }
+    },
+    {
+      "id": "50116",
+      "title": "帝国理工学院气候变化、管理与金融理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50116",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            42500英镑/年"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50116",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 27534,
+        "pageHtmlLength": 51645
+      }
+    },
+    {
+      "id": "50118",
+      "title": "帝国理工学院金融学理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50118",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            47500英镑/年"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50118",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 26353,
+        "pageHtmlLength": 49102
+      }
+    },
+    {
+      "id": "50119",
+      "title": "帝国理工学院金融与会计理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50119",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            47500英镑/年"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50119",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 27277,
+        "pageHtmlLength": 50989
+      }
+    },
+    {
+      "id": "50122",
+      "title": "帝国理工学院投资与财富管理理学硕士",
+      "university": "帝国理工学院",
+      "detailUrl": "https://m.compassedu.hk/majr/50122",
+      "ranking": {
+        "qs": 2
+      },
+      "projectInfo": {
+        "tuition": "学费\n          \n            \n                            47500英镑/年"
+      },
+      "applicationRequirements": {
+        "languageRequirements": "类型\n          总分\n          \n            \n              小分要求\n              \n            \n            \n            \n              \n              \n              确认\n            \n          \n        \n                \n          雅思\n          \n                          7          \n          \n                          L:6.5 | R:6.5 | W:6.5 | S:6.5           \n        \n                \n          托福\n          \n                          100          \n          \n                          L:22 | R:22 | W:22 | S:22           \n        \n                \n          PTE\n          \n                          69          \n          \n                          L:62 | R:62 | W:62 | S:62",
+        "academicRequirements": "申请要求可以看出，该项目偏好有一定定量优势的申请者，需满足概率、微积分、矩阵代数和实数分析等修课基础"
+      },
+      "curriculum": {
+        "specializations": [
+          null
+        ]
+      },
+      "additionalInfo": {},
+      "metadata": {
+        "scrapedAt": {},
+        "sourceUrl": "https://m.compassedu.hk/majr/50122",
+        "extractionMethod": "enhanced",
+        "pageTextLength": 26649,
+        "pageHtmlLength": 49164
+      }
+    }
+  ]
+}

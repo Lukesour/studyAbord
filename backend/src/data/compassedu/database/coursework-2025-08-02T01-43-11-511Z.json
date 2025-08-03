@@ -1,0 +1,122 @@
+[
+  {
+    "id": "daa600d6-68ca-4b0b-b054-0dc51e3b8266",
+    "major_id": "test_mit_finance_001",
+    "course_type": "core",
+    "course_name": "金融理论与实践",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "c3c160d7-d4ab-4317-b276-68361ccd3fea",
+    "major_id": "test_mit_finance_001",
+    "course_type": "core",
+    "course_name": "投资组合管理",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "b583fe48-da0f-466f-9f5c-3b48fd7c268f",
+    "major_id": "test_mit_finance_001",
+    "course_type": "core",
+    "course_name": "衍生品定价",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "805cf65d-f604-45f8-8ac6-0c8cbfeebf5f",
+    "major_id": "test_mit_finance_001",
+    "course_type": "core",
+    "course_name": "风险管理",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "f8504ea0-7d5d-4b7f-94c1-79b451284a70",
+    "major_id": "test_mit_finance_001",
+    "course_type": "core",
+    "course_name": "公司金融",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "7dc3b3a6-9304-49e9-8009-8ca8906b7bda",
+    "major_id": "test_mit_finance_001",
+    "course_type": "core",
+    "course_name": "金融建模",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "1c3889b5-a387-4896-8083-28f68c504331",
+    "major_id": "test_stanford_cs_001",
+    "course_type": "core",
+    "course_name": "机器学习",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "54f55d4d-0449-483d-b195-24f2d5797cc6",
+    "major_id": "test_stanford_cs_001",
+    "course_type": "core",
+    "course_name": "深度学习",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "a94a787b-ec38-4167-80fb-6b427c3e0fbd",
+    "major_id": "test_stanford_cs_001",
+    "course_type": "core",
+    "course_name": "计算机视觉",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "8fe19085-f413-4e6c-ad02-d2b60aac55e1",
+    "major_id": "test_stanford_cs_001",
+    "course_type": "core",
+    "course_name": "自然语言处理",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "8a82196b-ad73-4ff2-9789-7a8b2dc8328a",
+    "major_id": "test_stanford_cs_001",
+    "course_type": "core",
+    "course_name": "分布式系统",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  },
+  {
+    "id": "ce64aadb-5e0a-4bf9-aec4-83e8655b4235",
+    "major_id": "test_stanford_cs_001",
+    "course_type": "core",
+    "course_name": "算法设计与分析",
+    "course_description": null,
+    "credits": null,
+    "created_at": "2025-08-02T01:43:11.510Z",
+    "updated_at": "2025-08-02T01:43:11.510Z"
+  }
+]
